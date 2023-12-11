@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Objects
+{
+    public class License
+    {
+        public string? id { get; set; }
+        public string? Name { get; set; }
+        public string? Guid { get; set; }
+        public string? Server { get; set; }
+        public string? DataBase { get; set; }
+        public string? Password { get; set; }
+        public string? Redis { get; set; }
+        public string? Subscribers { get; set; }
+
+    }
+}
