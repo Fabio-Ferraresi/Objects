@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Objects.PaySlip">
+    <Position X="4.75" Y="1" Width="1.5" />
+    <AssociationLine Name="Attendance" Type="Objects.Attendance" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="6.25" Y="2.655" />
+        <Point X="11.51" Y="2.655" />
+        <Point X="11.51" Y="2.062" />
+        <Point X="11.75" Y="2.062" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.474" Y="-0.447" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="Paydata" Type="Objects.PayData" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="5.625" Y="3.002" />
+        <Point X="5.625" Y="3.714" />
+        <Point X="6.062" Y="3.714" />
+        <Point X="6.062" Y="4.25" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>IAKAAEAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAABEQI=</HashCode>
+      <FileName>Payroll\PaySlip.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Punctuality" />
+      <Property Name="Attendance" />
+      <Property Name="Paydata" />
+      <Property Name="Period" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Attendance">
+    <Position X="11.75" Y="0.5" Width="1.5" />
+    <AssociationLine Name="Absences" Type="Objects.Absences">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-0.979" Y="0.227" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="Leaves" Type="Objects.aLeave" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="13.25" Y="2.062" />
+        <Point X="14.125" Y="2.062" />
+        <Point X="14.125" Y="6.312" />
+        <Point X="13.75" Y="6.312" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-0.343" Y="4.401" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="Punctuality" Type="Objects.Punctuality" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="12.438" Y="0.5" />
+        <Point X="12.438" Y="0.26" />
+        <Point X="7.875" Y="0.26" />
+        <Point X="7.875" Y="0.5" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Overtime" Type="Objects.Overtime" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="13.25" Y="1.52" />
+        <Point X="14.495" Y="1.52" />
+        <Point X="14.495" Y="9.125" />
+        <Point X="13.75" Y="9.125" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-0.208" Y="7.77" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAgAAAgAAAAgAAAAAAEAAAAAAgAEAAABAgQ=</HashCode>
+      <FileName>Attendance\Attendance.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Punctuality" />
+      <Property Name="Overtime" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="TimeSheet" />
+      <Property Name="Absences" />
+      <Property Name="Leaves" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Objects.PayData">
+    <Position X="5.25" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAIEAAA=</HashCode>
+      <FileName>Payroll\PaySlip.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Earnings" />
+      <Property Name="Deductions" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Deductions">
+    <Position X="7.25" Y="3" Width="1.5" />
+    <AssociationLine Name="Contributions" Type="Objects.PayslipItem" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8.75" Y="3.125" />
+        <Point X="10.688" Y="3.125" />
+        <Point X="10.688" Y="3.5" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-0.053" Y="0.338" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="Repayments" Type="Objects.PayslipItem" FixedToPoint="true">
+      <Path>
+        <Point X="8.75" Y="3.75" />
+        <Point X="10" Y="3.75" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.285" Y="0.102" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="Liabilities" Type="Objects.PayslipItem" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="7.938" Y="3.868" />
+        <Point X="7.938" Y="4.25" />
+        <Point X="10" Y="4.25" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAACAQAAAAAAA=</HashCode>
+      <FileName>Payroll\PaySlip.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Contributions" />
+      <Property Name="Repayments" />
+      <Property Name="Liabilities" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Objects.Earnings">
+    <Position X="7.25" Y="5.25" Width="1.5" />
+    <AssociationLine Name="Overtime" Type="Objects.PayslipItem" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8.75" Y="6.125" />
+        <Point X="9.125" Y="6.125" />
+        <Point X="9.125" Y="6" />
+        <Point X="10" Y="6" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Welfare" Type="Objects.PayslipItem" FixedToPoint="true">
+      <Path>
+        <Point X="8.75" Y="5.375" />
+        <Point X="10" Y="5.375" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Additions" Type="Objects.PayslipItem" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8" Y="5.25" />
+        <Point X="8" Y="4.812" />
+        <Point X="10" Y="4.812" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAAAAAAAAAAAAAAAAAgAAAgQAAAAAAAA=</HashCode>
+      <FileName>Payroll\PaySlip.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Overtime" />
+      <Property Name="Welfare" />
+      <Property Name="Additions" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Objects.PayslipItem">
+    <Position X="10" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAgIAAAAAAAAAAAAAAQAAACAAAAAAAAAAAAgQAAAQAA=</HashCode>
+      <FileName>Payroll\PayslipItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Punctuality">
+    <Position X="7.25" Y="0.5" Width="1.5" />
+    <AssociationLine Name="Entry" Type="Objects.Irregularity" FixedToPoint="true">
+      <Path>
+        <Point X="8.75" Y="1.188" />
+        <Point X="9.75" Y="1.188" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Attendance\Punctuality.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Entry" />
+      <Property Name="Leave" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Irregularity">
+    <Position X="9.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAABAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Attendance\Irregularity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Absences">
+    <Position X="12.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAEACAAA=</HashCode>
+      <FileName>Attendance\Absences.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.aLeave">
+    <Position X="12.25" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAEA=</HashCode>
+      <FileName>Attendance\aLeave.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Overtime">
+    <Position X="12.25" Y="8.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAAAAAAAAQAAAAACAAAAAAAAAAAAAAAAAQAA=</HashCode>
+      <FileName>Attendance\Overtime.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.TimeSheet">
+    <Position X="9.75" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEQAAQAAgAIAAAAAAgACAAAAAAAABAgAEIQAAAgA=</HashCode>
+      <FileName>Attendance\TimeSheet.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Spans" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Objects.Span">
+    <Position X="7.25" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEQAAAAAAAIAAAAAAAAAAAQAAAAAAAgAEAAAAAAA=</HashCode>
+      <FileName>Attendance\Span.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="PunchIn" />
+      <Property Name="PunchOut" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Punch">
+    <Position X="4.25" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAAAAAAIAAAAAAAAAAAEAAAAAAABAAAAAAAAA=</HashCode>
+      <FileName>Attendance\Punch.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Period">
+    <Position X="4.5" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAACAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>General\Period.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Objects.JsonTree">
+    <Position X="3.75" Y="0.75" Width="1.5" />
+    <AssociationLine Name="Children" Type="Objects.JsonTree" ManuallyRouted="true">
+      <Path>
+        <Point X="4.282" Y="3.2" />
+        <Point X="4.282" Y="4.083" />
+        <Point X="4.728" Y="4.083" />
+        <Point X="4.728" Y="3.2" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.593" Y="0.468" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AEACgQAAAAAAAAAgAAAEAAAAAAAAAAAAAAAgAAIAgAA=</HashCode>
+      <FileName>General\JsonTree.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Children" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

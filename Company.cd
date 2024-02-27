@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Objects.Company">
+    <Position X="1.75" Y="1.5" Width="1.5" />
+    <InheritanceLine Type="Objects.Identity" FixedFromPoint="true">
+      <Path>
+        <Point X="6" Y="0.75" />
+        <Point X="2.5" Y="0.75" />
+        <Point X="2.5" Y="1.5" />
+      </Path>
+    </InheritanceLine>
+    <AssociationLine Name="Branding" Type="Objects.Brand" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="3.25" Y="3.75" />
+        <Point X="4.688" Y="3.75" />
+        <Point X="4.688" Y="2.938" />
+        <Point X="5.438" Y="2.938" />
+        <Point X="5.438" Y="3" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAJAAAAAAAACIAAABAAAgAAAACgAAAAABEAAA=</HashCode>
+      <FileName>Company\Company.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Registration" />
+      <Property Name="Branding" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Registration">
+    <Position X="4.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAgAAAAAAAAA=</HashCode>
+      <FileName>Company\Registration.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Country" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Country">
+    <Position X="7.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAg=</HashCode>
+      <FileName>General\Country.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Events" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Objects.Event">
+    <Position X="9.5" Y="2.75" Width="1.5" />
+    <InheritanceLine Type="Objects.Identity" FixedFromPoint="true">
+      <Path>
+        <Point X="7.5" Y="0.75" />
+        <Point X="10.52" Y="0.75" />
+        <Point X="10.52" Y="2.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAABAAAAAAAABAAAAAAAAAAA=</HashCode>
+      <FileName>Events\Event.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Identity" Collapsed="true">
+    <Position X="6" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAACAAAAAQAAAAAAAAAAAAAAAAAAkA=</HashCode>
+      <FileName>General\Identity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Logo">
+    <Position X="7.25" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAgAAAAAgA=</HashCode>
+      <FileName>Company\Logo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Brand">
+    <Position X="4.75" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Company\Brand.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Logo" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

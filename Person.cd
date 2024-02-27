@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Objects.Person">
+    <Position X="2.25" Y="1.5" Width="1.5" />
+    <AssociationLine Name="Dependant" Type="Objects.Person" ManuallyRouted="true">
+      <Path>
+        <Point X="2.25" Y="2.265" />
+        <Point X="1.117" Y="2.265" />
+        <Point X="1.117" Y="2.945" />
+        <Point X="2.25" Y="2.945" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>EABAAACAAAAAAAAACEAACAAACAAAAAADAAAgAAAAQAA=</HashCode>
+      <FileName>Person\Person.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Address" />
+      <Property Name="Bio" />
+      <Property Name="Education" />
+      <Property Name="Experience" />
+      <Property Name="Document" />
+      <Property Name="Reference" />
+      <Property Name="Dependant" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Objects.Bio">
+    <Position X="4.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Person\Bio.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Contact">
+    <Position X="7.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAACAEAAAAAAAAAIAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Person\Contact.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Cards" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Objects.Card">
+    <Position X="9.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAAAAAAAAAAAAAAAAAABAAAAAAAAAgA=</HashCode>
+      <FileName>Person\Card.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Education">
+    <Position X="4.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAACAAAAAAAAAAAAAACQAAAAAAAABAAAAAAAAAwA=</HashCode>
+      <FileName>Person\Education.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Experience">
+    <Position X="0.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAACAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAABAAAAwA=</HashCode>
+      <FileName>Person\Experience.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.IdDoc">
+    <Position X="7.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEEAAAAAAAgAAAAAAAAAAAAAAAAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>Person\IdDoc.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

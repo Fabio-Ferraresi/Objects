@@ -9,7 +9,6 @@ namespace Objects
     public class CompanyDto : Identity
     {
         public int collectionid { get; set; }
-        public int id { get; set; }
         public String? Acronym { get; set; }
         public string? Tin { get; set; }
         public int Redis { get; set; }

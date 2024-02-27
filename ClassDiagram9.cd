@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Objects.Subscription">
+    <Position X="3" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEAAAAAAAAAAAAgAAAIABAACAQAABgAACwA=</HashCode>
+      <FileName>User\Server.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Company" />
+      <Property Name="Country" />
+      <Property Name="License" />
+      <Property Name="Server" />
+      <Property Name="user" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Company" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAJAAAAAAAACIAAABAAAgAAAACgAAAAABEAAA=</HashCode>
+      <FileName>Company\Company.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Country" Collapsed="true">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAg=</HashCode>
+      <FileName>General\Country.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.License">
+    <Position X="8.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAgBAAAAAQAAAAABAACAAAAAwAAAgA=</HashCode>
+      <FileName>User\License.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.Server">
+    <Position X="8.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAAARAAAAABAAACAAAAAAAAgA=</HashCode>
+      <FileName>User\Server.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Development" />
+      <Property Name="Production" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Objects.Access">
+    <Position X="11.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAgAAAAAAQAAAAAAAACAAAAAgAAAAA=</HashCode>
+      <FileName>User\Server.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Objects.User" Collapsed="true">
+    <Position X="5.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAACAAAAAAAEAAAAAgACAIABAAAwAAABAABCAI=</HashCode>
+      <FileName>User\User.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
