@@ -10,7 +10,9 @@ namespace Objects
     {
         public String? Department { get; set; }
         public String? Title { get; set; }
-        public String? Supervisor { get; set; }
         public String? Description { get; set; }
+        public Account? Category { get; set; }
+        public String? Supervisor { get; set; }
+
     }
 }

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Xml.Linq;
 
 namespace Objects
 {
@@ -13,7 +14,7 @@ namespace Objects
         public List<Event>? Holidays { get; set; }
         public string? Address { get; set; }
         public Registration? Registration { get; set; }
-        public string? Setting{ get; set; }
+        public XDocument? Settings { get; set; }
         public string? Rates { get; set; }
         public string? Policy { get; set; }
         public string? Configuration { get; set; }

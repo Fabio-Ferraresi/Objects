@@ -24,21 +24,7 @@ namespace Objects
         public IEnumerable<object>? SelectedObjects { get; set; }
     }
 
-    public class Control
-    {
-        public string? Type { get; set; }
-        public List<Column?>? Columns { get; set; }
-        public List<Tab?>? Tabs { get; set; }
-    }
 
-
-    public class Column
-    {
-        public string? Name { get; set; }
-        public string? Label { get; set; }
-        public string? Format { get; set; }
-        public String? Width { get; set; }
-    }
 
     public class Tab
     {

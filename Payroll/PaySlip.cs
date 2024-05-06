@@ -10,6 +10,7 @@ namespace Objects
     {
         public Employee? Employee { get; set; }
         public Period? Period { get; set; }
+        public List<Contract>? Contracts { get; set; }
         public Punctuality? Punctuality { get; set; }=  new Punctuality();
         public decimal SalaryperMinute { get; set; }
         public List<DateTime>? WorkSchedule { get; set; }
