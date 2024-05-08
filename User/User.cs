@@ -12,15 +12,14 @@ namespace Objects
         public Holding? Holding { get; set; }
         public Company? Company { get; set; }
         public Employee? Employee { get; set; }
-        public String? License { get; set; }
-        public String? Guid { get; set; }
-        public string? Token { get; set; }
+        public string? License { get; set; }
+        public string? Guid { get; set; }
         public Role? Role { get; set; }
         public Setting? Settings { get; set; }
         public Period? Period { get; set; } = new Period();
         public int Language { get; set; }
         public int? Sidebar { get; set; }
-        public object? info { get; set; }
+
 
     }
 }
