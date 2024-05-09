@@ -19,5 +19,6 @@ namespace Objects
         public string? Policy { get; set; }
         public string? Configuration { get; set; }
         public Brand? Branding { get; set; }
+        public string? Guid { get; set; }
     }
 }

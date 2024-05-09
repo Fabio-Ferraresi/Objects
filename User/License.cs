@@ -11,7 +11,7 @@ namespace Objects
         public string? id { get; set; }
         public string? Name { get; set; }
         public string? Guid { get; set; }
-        public string? UserGuid { get; set; }
+        public string? xGuid { get; set; }
         public string? Server { get; set; }
         public string? DataBase { get; set; }
         public string? Password { get; set; }
