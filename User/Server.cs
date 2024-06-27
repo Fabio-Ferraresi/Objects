@@ -5,29 +5,34 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Objects
-{ 
+{
+    public class SubscriptionSetDto 
+    {
+        public Company? Company { get; set; }
+        public Country? Country { get; set; }
+        public DateTime? RegistrationDate { get; set; }
+        public DateTime? ExpiryDate { get; set; }
+        public int? SubscriptionType { get; set; }
+        public User? user { get; set; }
+        public Server? Server { get; set; }
+        public string? Database { get; set; }
+    }
     public class Subscription
     {
         public int id { get; set; }
-        public String? Holding { get; set; }
         public Company? Company { get; set; }
-        public Country? Country { get; set; }
-        public String? UserName { get; set; }
-        public String? Password { get; set; }
-        public License? License { get; set; }
         public String? Guid { get; set; }
-        public string? Database { get; set; }
         public Server? Server { get; set; }
-        public User? user { get; set; }
+        public DateTime? RegistrationDate { get; set; }
+        public DateTime? ExpiryDate { get; set; }
+        public int? SubscriptionType { get; set; }
+
     }
 
 
     public class Server
     {
         public int id { get; set; }
-        public String? Name { get; set; }
-        public String? Acronym { get; set; }
-        public String? Guid { get; set; }
         public Access? Development { get; set; }
         public Access? Production { get; set; }
 

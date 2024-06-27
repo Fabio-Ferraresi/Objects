@@ -10,6 +10,7 @@ namespace Objects
     {
         public int collectionid { get; set; }
         public String? Acronym { get; set; }
+        public String? AccessCode { get; set; }
         public string? Tin { get; set; }
         public int Redis { get; set; }
         public User? user { get; set; }

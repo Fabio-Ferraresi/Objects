@@ -16,7 +16,8 @@ namespace Objects
         public string? DataBase { get; set; }
         public string? Password { get; set; }
         public string? Redis { get; set; }
-
-
+        public DateTime? RegistrationDate { get; set; }
+        public DateTime? ExpiryDate { get; set; }
+        public int? SubscriptionType { get; set; }
     }
 }

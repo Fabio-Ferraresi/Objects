@@ -10,6 +10,7 @@ namespace Objects
     public class Company: Identity
     {
         public string? Acronym { get; set; }
+        public string? AccessCode { get; set; }
         public string? Tin { get; set; }
         public List<Event>? Holidays { get; set; }
         public string? Address { get; set; }

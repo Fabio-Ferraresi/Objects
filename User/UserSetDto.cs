@@ -7,13 +7,13 @@ using System.Xml.Linq;
 
 namespace Objects
 {
-    public class UserDto
+    public class UserSetDto
     {
-        public string? License { get; set; }
-        public string? Guid { get; set; }
         public Company? Company { get; set; }
-        public int UserInfo { get; set; }
-        public int Redis { get; set; }
+        public PersonSetDto? Person { get; set; }
+        public string? UserName { get; set; }
+        public string? Password { get; set; }
+        public string? guid { get; set; }
 
 
     }
