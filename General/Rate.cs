@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Objects
 {
-    public class Rate : Identity
+    public class Stringtxt
     {
-        public string? CalculateOn { get; set; }
-        public decimal? Value { get; set; }
+        public int language { get; set; }
+        public int code { get; set; }
     }
 }

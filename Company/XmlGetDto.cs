@@ -2,7 +2,7 @@
 
 namespace Objects
 {
-    public class SettingsDto
+    public class XmlGetDto
     {
         public int Companyid { get; set; }
         public int objectid { get; set; }

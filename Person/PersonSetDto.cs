@@ -11,7 +11,7 @@ namespace Objects
         public DateTime? Date { get; set; }
         public List<IdDoc>? Document { get; set; }
         public string? email { get; set; }
-        public string? telephone { get; set; }
+        public string? mobile { get; set; }
         public User? user { get; set; }
     }
 }

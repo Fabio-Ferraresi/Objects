@@ -14,4 +14,17 @@ namespace Objects
         public IFormFile? File { get; set; }
         public User? user { get; set; }
     }
+
+    public class SetDataItem
+    {
+        public int Object { get; set; }
+        public int Field { get; set; }
+        public object? Value { get; set; }
+    }
+    public class SetData
+    {
+        public List<SetDataItem>? items { get; set; }
+        public User? user { get; set; }
+    }
+
 }

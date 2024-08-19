@@ -14,11 +14,12 @@ namespace Objects
         public Employee? Employee { get; set; }
         public string? License { get; set; }
         public string? Guid { get; set; }
+        public string? email { get; set; }
         public Role? Role { get; set; }
         public Setting? Settings { get; set; }
         public Period? Period { get; set; }
         public int Language { get; set; }
-        public int? Sidebar { get; set; }
+        public String? msg { get; set; }
 
 
     }

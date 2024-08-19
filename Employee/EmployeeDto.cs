@@ -5,12 +5,12 @@ namespace Objects
     {
         public int Companyid { get; set; }
         public int Employeeid { get; set; }       
-        public ContractDto? Contract { get; set; } = new ContractDto();
-        public PersonDto? Person { get; set; } = new PersonDto();
-        public DossierDto? Dossier { get; set; } = new DossierDto();
-        public LoanDto? Loan { get; set; } = new LoanDto();
-        public ItemDto? Membership { get; set; } = new ItemDto();
-        public ArrearsDto? Arrears { get; set; }= new ArrearsDto();
+        public ContractDto? Contract { get; set; }
+        public PersonDto? Person { get; set; } 
+        public DossierDto? Dossier { get; set; } 
+        public LoanDto? Loan { get; set; } 
+        public ItemDto? Membership { get; set; } 
+        public ArrearsDto? Arrears { get; set; }
         public LumpSumDto? lumpsum { get; set; }
         public int Info { get; set; }
         public User? user { get; set; }

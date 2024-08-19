@@ -10,7 +10,10 @@ namespace Objects
     {
         public string? Template { get; set; }
         public string? Sender { get; set; }
+        public string? Name { get; set; }
         public string? Recipient { get; set; }
         public string? Credential { get; set; }
+        public string? Subject { get; set; }
+        public string? Body { get; set; }
     }
 }

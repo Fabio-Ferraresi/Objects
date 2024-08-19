@@ -11,6 +11,7 @@ namespace Objects
         public int Type { get; set; }
         public User? user { get; set; }
         public int Redis { get; set; }
+        public Period? Period { get; set; }
 
 
 

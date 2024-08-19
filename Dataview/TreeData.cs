@@ -3,17 +3,17 @@ namespace Objects
 {
     public class TreeData
     {
-        public int Id { get; set; }
-        public int? Root { get; set; }
         public int NodeId { get; set; }
         public int? ParentId { get; set; }
         public string? Name { get; set; }
-        public bool HasChild { get; set; }
+        public bool HasChildren { get; set; }
+        public List<Group>? Children { get; set; }
         public bool Expanded { get; set; }
         public bool IsSelected { get; set; }
-        public JsonObject? Jobject { get; set; } = null;
-        public List<int>? Children { get; set; } = null;
-        public ViewControl? View { get; set; } = null;
-
+        public bool IsLeaf { get; set; }
+        public Node SelectedNode { get; set; } = new();
+        public Panel SelectedPanel { get; set; } = new();
+        public Component SelectedComponent { get; set; } = new();
+        public List<dynamic>? Records { get; set; }
     }
 }
