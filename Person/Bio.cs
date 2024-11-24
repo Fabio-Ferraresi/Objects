@@ -8,5 +8,6 @@ namespace Objects
 {
     public class Bio: Identity
     {
+        public string? Picture{ get; set; }
     }
 }

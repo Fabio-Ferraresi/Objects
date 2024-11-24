@@ -14,6 +14,7 @@ namespace Objects
         public int Recipient { get; set; }
         public string? Protocol { get; set; }
         public string? Subject { get; set; }
+        public string? Reference { get; set; }
         public string? Filename { get; set; }
         public User? user { get; set; }
         public ContractSetDto? Contract { get; set; }

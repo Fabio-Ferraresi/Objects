@@ -11,7 +11,7 @@ namespace Objects
     {
         public DateTime? IssueDate { get; set; }
         public DateTime? ExpiryDate { get; set; }
-        public String? Issuer { get; set; }
-        public Bitmap? Image { get; set; }
+        public string? Issuer { get; set; }
+        public string? Image { get; set; }
     }
 }

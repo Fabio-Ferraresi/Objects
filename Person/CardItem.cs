@@ -9,8 +9,8 @@ namespace Objects
     public class CardItem
     {
 
-        public String? id { get; set; }
-        public String? Item { get; set; }
-        public String? Value { get; set; }
+        public string? id { get; set; }
+        public string? Item { get; set; }
+        public string? Value { get; set; }
     }
 }

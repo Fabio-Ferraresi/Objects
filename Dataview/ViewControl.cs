@@ -19,8 +19,10 @@ namespace Objects
 
     public class Node
     {
+        public int AccountId { get; set; }
         public int Id { get; set; }
         public int NodeId { get; set; }
+        public string stringid { get; set; }
         public string Name { get; set; }
         public OnNode? OnNode { get; set; }
         public OnLeaf? OnLeaf { get; set; }
@@ -56,6 +58,7 @@ namespace Objects
     {
         public string Endpoint { get; set; }
         public string Payload { get; set; }
+        public string Namefrom { get; set; }
     }
     public class Panel
     {

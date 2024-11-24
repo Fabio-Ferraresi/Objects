@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Objects
 {
-    public class Details
+    public class Template:Identity
     {
-        public int? id { get; set; }
-        public object? item { get; set; }
+        public String? Description { get; set; }
+        public string? Text { get; set; }
     }
 }

@@ -18,12 +18,14 @@ namespace Objects
         public Identity? Sender { get; set; }
         public Identity? Recipient { get; set; }
         public DateTime? Date { get; set; } = null;
-        public String? Subject { get; set; }
-        public String? Protocol { get; set; }
-        public String? Text { get; set; }
+        public string? Subject { get; set; }
+        public string? Protocol { get; set; }
+        public string? Reference { get; set; }
+        public string? Text { get; set; }
         public List<SaveDto>? Attachments { get; set; }
         public List<Identity>? Related { get; set; }
         public object? DetailObject { get; set; }
+
     }
 
 }

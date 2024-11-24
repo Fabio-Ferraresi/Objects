@@ -20,6 +20,7 @@ namespace Objects
         public int Object { get; set; }
         public int Field { get; set; }
         public object? Value { get; set; }
+        public byte[]? BValue { get; set; }
     }
     public class SetData
     {

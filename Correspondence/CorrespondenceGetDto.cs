@@ -1,6 +1,6 @@
 ﻿namespace Objects
 {
-    public class CorrespondenceDto
+    public class CorrespondenceGetDto
     {
         public int id { get; set; }
         public int Collection { get; set; }

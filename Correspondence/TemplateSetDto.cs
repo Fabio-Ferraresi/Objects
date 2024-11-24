@@ -3,7 +3,7 @@
     public class TemplateSetDto
     {
 
-        public int Accountid { get; set; }
+        public int id { get; set; }
         public String? String { get; set; }
         public User? user { get; set; }
     }
