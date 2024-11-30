@@ -12,6 +12,7 @@ namespace Objects
         public string? Acronym { get; set; }
         public string? AccessCode { get; set; }
         public string? Tin { get; set; }
+        public List<Identity>? Section { get; set; }
         public List<Event>? Holidays { get; set; }
         public string? Address { get; set; }
         public Registration? Registration { get; set; }
@@ -22,4 +23,5 @@ namespace Objects
         public Brand? Branding { get; set; }
         public string? Guid { get; set; }
     }
+    
 }

@@ -9,5 +9,8 @@ namespace Objects
     public class Bio: Identity
     {
         public string? Picture{ get; set; }
+        public string? Text { get; set; }
+        public string? Contact { get; set; }
+        public string? Gender { get; set; }
     }
 }

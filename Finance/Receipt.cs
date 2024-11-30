@@ -1,13 +1,13 @@
 ﻿
 namespace Objects
 {
-    public class Check
+    public class Receipt : Identity
     {
-        public int? id { get; set; }
-        public string? Name { get; set; }
         public DateTime? Date { get; set; }
-        public BankAccount? Account { get; set; }
+        public BankAccount? BankAccount { get; set; }
         public string? Description { get; set; }
         public decimal? Amount { get; set; }
+
+        public int field { get; set; }
     }
 }
