@@ -12,5 +12,7 @@ namespace Objects
         public string? Text { get; set; }
         public string? Contact { get; set; }
         public string? Gender { get; set; }
+        public string? Religion { get; set; }
+        public string? Education { get; set; }
     }
 }
