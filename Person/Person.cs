@@ -10,8 +10,6 @@ namespace Objects
     {
         public Employee? Employee { get; set; }
         public List<Contact>? Address { get; set; }
-        public DateTime Date { get; set; }
-        public int? Age { get; set; }
         public Bio?  Bio { get; set; }
         public List<Education>? Education { get; set; }
         public List<Experience>? Experience { get; set; }
