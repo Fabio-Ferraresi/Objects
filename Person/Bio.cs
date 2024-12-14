@@ -20,5 +20,6 @@ namespace Objects
         public string? Skill { get; set; }
         public string? Certification { get; set; }
         public string? Languages { get; set; }
+        public string? Tin { get; set; }
     }
 }
