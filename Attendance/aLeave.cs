@@ -11,6 +11,7 @@ namespace Objects
     {
         public Account? Account { get; set; }
         public DateTime Date { get; set; }
+        public string? Event { get; set; }
 
     }
 }

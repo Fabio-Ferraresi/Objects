@@ -12,6 +12,7 @@ namespace Objects
         public int Language { get; set; }
         public Period? Period { get; set; }
         public int Redis { get; set; }
+        public User? User { get; set; }
 
     }
 }
