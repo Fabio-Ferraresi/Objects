@@ -18,6 +18,7 @@ namespace Objects
 
     public class Days 
     {
+        public string? name { get; set; }
         public decimal yy { get; set; }
         public int dd { get; set; }
     }

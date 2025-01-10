@@ -8,11 +8,12 @@ namespace Objects
 {
     public class Job:Identity
     {
-        public String? Department { get; set; }
-        public String? Title { get; set; }
-        public String? Description { get; set; }
+        public string? Department { get; set; }
+        public string? Title { get; set; }
+        public string? Description { get; set; }
         public Account? Category { get; set; }
-        public String? Supervisor { get; set; }
+        public string? Supervisor { get; set; }
+        public string? WorkShedule { get; set; }
         public string? Text { get; set; }
     }
 }

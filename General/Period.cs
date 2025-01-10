@@ -15,6 +15,7 @@ namespace Objects
         public DateTime DateEnd { get; set; }
         public int serial { get; set; }
         public List<Period>? SubPeriods { get; set; }
+        public List<PayslipData>? Payslips { get; set; }
 
     }
 
