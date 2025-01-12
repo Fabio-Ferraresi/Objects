@@ -9,6 +9,7 @@
         public decimal Salary { get; set; }
         public string? Duties { get; set; }
         public string? WorkShedule { get; set; }
+        public string? PunchId { get; set; }
         public List<Job>? Job { get; set; }
         public Parent? Grade { get; set; }
         public Parent? Branch { get; set; }

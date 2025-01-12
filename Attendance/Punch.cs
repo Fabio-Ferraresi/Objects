@@ -10,8 +10,9 @@ namespace Objects
     {
         public DateTime Actual { get; set; }
         public DateTime Scheduled { get; set; }
-        public int LateEntry { get; set; }
-        public int EarlyLeave { get; set; }
+        public int Entry { get; set; }
+        public int Leave { get; set; }
+        public bool isFixed { get; set; }
     }
 
 }

@@ -13,8 +13,8 @@ namespace Objects
         public Punch? PunchOut { get; set; }
         public int ActualMinutes { get; set; }
         public int ExpectedMinutes { get; set; }
-        public int LateEntry { get; set; }
-        public int EarlyLeave { get; set; }
+        public int Entry { get; set; }
+        public int Leave { get; set; }
 
     }
 }
