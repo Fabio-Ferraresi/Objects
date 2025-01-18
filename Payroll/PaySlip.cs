@@ -10,41 +10,25 @@ namespace Objects
     {
         public Employee? Employee { get; set; }
         public Period? Period { get; set; }
-        public List<Contract>? Contracts { get; set; }
-        public Punctuality? Punctuality { get; set; }=  new Punctuality();
-        public decimal SalaryperMinute { get; set; }
-        public List<DateTime>? WorkSchedule { get; set; }
         public Attendance? Attendance { get; set; }
         public PayData? Paydata { get; set; }
         public Summary? Summary { get; set; }
+        public List<Settings>? Settings { get; set; }
         public User? user { get; set; }
 
     }
 
     public class PayData 
 
-    { 
-        public Earnings? Earnings { get; set; }  = new Earnings();
-        public Deductions? Deductions { get; set; }=new Deductions();
+    {
+        public List<PayslipItem> Earning { get; set; } = new List<PayslipItem>();
+        //public List<PayslipItem> Deductions { get; set; } = new List<PayslipItem>();
+        public Dictionary<string, List<PayslipItem>> Deduction { get; set; } = new Dictionary<string,List<PayslipItem>>();
         public Decimal? NetPay { get; set; }
     }
 
-    public class Earnings 
-    { 
-        public List<PayslipItem>? Salary { get; set; }  = new List<PayslipItem>();
-        public List<PayslipItem>? Overtime { get; set; } = new List<PayslipItem>();
-        public List<PayslipItem>? Welfare { get; set; }= new List<PayslipItem>();
-        public List<PayslipItem>? Additions { get; set; } = new List<PayslipItem>();
-    }
 
-    public class Deductions
-    {
-        public List<PayslipItem>? Contributions { get; set; } = new List<PayslipItem>();
-        public List<PayslipItem>? Repayments { get; set; } = new List<PayslipItem>();
-        public List<PayslipItem>? Liabilities { get; set; } = new List<PayslipItem>();
-    }
-
-    public class Summary
+   public class Summary
     {
         public decimal Earnings { get; set; } 
         public EarningSummary? EarningSummary { get; set; } = new EarningSummary();
@@ -69,6 +53,31 @@ namespace Objects
     {
         public String? Name { get; set; }
         public decimal Value { get; set; }
+
+    }
+
+    public class PayslipItem
+    {
+        public string? Stringid { get; set; }
+        public string? Name { get; set; }
+        public string? Group { get; set; }
+        public string? Base { get; set; }
+        public string? Value { get; set; }
+        public decimal Rate { get; set; }
+        public string? Payee { get; set; }
+        public decimal Amount { get; set; }
+        public bool Taxable { get; set; }
+        public string? Applicable { get; set; }
+        public Period? Period { get; set; }  
+        public List<PayslipItem>? Slabs { get; set; }
+
+    }
+
+    public class Settings
+    {
+        public string? Name { get; set; }
+        public Dictionary<string,string>? Values { get; set; }
+        public string? xml { get; set; }
 
     }
 }

@@ -17,7 +17,14 @@ namespace Objects
         public Boolean? Active { get; set; }
         public BankAccount? BankAccount { get; set; }
         public int collectionid { get; set; }
+        public ContractType? Type { get; set; }
 
 
+    }
+
+    public class ContractType
+    {
+        public int? id { get; set; }
+        public string? Stringid { get; set; }
     }
 }

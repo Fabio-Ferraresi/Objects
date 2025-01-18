@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Xml.Linq;
 
 namespace Objects
 {
@@ -12,8 +13,20 @@ namespace Objects
         public string? id { get; set; }
         public decimal amount { get; set; }
         public DateTime date { get; set; }
-        public String? category { get; set; }
+        public string? category { get; set; }
         public bool value { get; set; }
         public User? user { get; set; }
+
+    }
+
+    public class RatesDto
+    {
+        public string? Stringid { get; set; }
+        public string? category { get; set; }
+        public decimal amount { get; set; }
+        public PaySlip? payslip { get; set; }
+        public bool value { get; set; }
+
+
     }
 }

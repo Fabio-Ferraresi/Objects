@@ -27,6 +27,6 @@ namespace Objects
     {
         public int? index { get; set; }
         public XElement xe { get; set; }
-        public DateTime rdate { get; set; }
+        public DateTime date { get; set; }
     }
 }
