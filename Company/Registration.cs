@@ -12,6 +12,6 @@ namespace Objects
     {
         public Country? Country  { get; set; }
         public DateTime? Commencement { get; set; }
-        public XDocument? Settings { get; set; }
+        public string? Settings { get; set; }
     }
 }
