@@ -26,6 +26,7 @@ namespace Objects
         public decimal amount { get; set; }
         public PaySlip? payslip { get; set; }
         public bool value { get; set; }
+        public Dictionary<string, List<Proclamation>>? rule { get; set; }
 
 
     }

@@ -21,8 +21,7 @@ namespace Objects
     public class PayData 
 
     {
-        public List<PayslipItem> Earning { get; set; } = new List<PayslipItem>();
-        //public List<PayslipItem> Deductions { get; set; } = new List<PayslipItem>();
+        public Dictionary<string, List<PayslipItem>> Earning { get; set; } = new Dictionary<string, List<PayslipItem>>();
         public Dictionary<string, List<PayslipItem>> Deduction { get; set; } = new Dictionary<string,List<PayslipItem>>();
         public Decimal? NetPay { get; set; }
     }
@@ -30,10 +29,13 @@ namespace Objects
 
    public class Summary
     {
-        public decimal Earnings { get; set; } 
-        public EarningSummary? EarningSummary { get; set; } = new EarningSummary();
+        public decimal BasicSalary { get; set; }
         public decimal Taxable { get; set; }
-        public List<TaxableDetail>? TaxableDetails { get; set; }= new List<TaxableDetail>();
+        public decimal SalaryTax { get; set; }
+        public decimal PEmployee { get; set; }
+        public decimal PEmployer { get; set; }
+        public decimal Earnings { get; set; } 
+        public decimal Additions { get; set; }
         public decimal Contributions { get; set; }
         public decimal Deductions { get; set; }
         public decimal Repayments { get; set; }

@@ -56,6 +56,7 @@ namespace Objects
 
     public class DataSource 
     {
+        public string ObjectType { get; set; }
         public string Endpoint { get; set; }
         public string Payload { get; set; }
         public string Namefrom { get; set; }
@@ -97,6 +98,7 @@ namespace Objects
         public string? Field { get; set; }
         public string? Label { get; set; }
         public string? Width { get; set; }
+        public string? Type { get; set; }
         public string? Format { get; set; }
         public string? Align { get; set; }
         public string? Sort { get; set; }

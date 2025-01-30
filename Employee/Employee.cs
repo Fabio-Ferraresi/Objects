@@ -16,7 +16,7 @@ namespace Objects
         public string? AttendanceMachineId { get; set; }
         public Boolean? Active { get; set; }
         public BankAccount? BankAccount { get; set; }
-        public int collectionid { get; set; }
+        //public int collectionid { get; set; }
         public ContractType? Type { get; set; }
 
 

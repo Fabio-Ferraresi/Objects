@@ -11,6 +11,7 @@ namespace Objects
         public Leave? Approval { get; set; }
         public Leave? Actual { get; set; }
         public List<Days>? Days { get; set; }
+        public List<Absence>? Absences { get; set; }
         public string? years { get; set; }
         public int leavedays { get; set; }
     }
