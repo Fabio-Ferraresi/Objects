@@ -10,4 +10,19 @@ namespace Objects
     {
         public decimal? Quota { get; set; }
     }
+    public class TaskData
+    {
+        public int TaskId { get; set; }
+        public string TaskName { get; set; }
+        public DateTime StartDate { get; set; }
+        public DateTime EndDate { get; set; }
+        public int Duration { get; set; }
+        public int? ParentId { get; set; }
+        public int Completed { get; set; }
+        public int Planned { get; set; }
+        public int Balance { get; set; }
+        public int ActualDays { get; set; }
+        public int ActualAccrued { get; set; }
+    }
+
 }
