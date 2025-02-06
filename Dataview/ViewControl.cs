@@ -99,6 +99,7 @@ namespace Objects
         public string? Label { get; set; }
         public string? Width { get; set; }
         public string? Type { get; set; }
+        public string? Edit { get; set; }
         public string? Format { get; set; }
         public string? Align { get; set; }
         public string? Sort { get; set; }
