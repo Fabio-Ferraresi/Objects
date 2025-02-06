@@ -12,6 +12,7 @@ namespace Objects
     }
     public class TaskData
     {
+        public int Id { get; set; }
         public int TaskId { get; set; }
         public string TaskName { get; set; }
         public DateTime StartDate { get; set; }
