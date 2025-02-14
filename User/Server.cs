@@ -16,6 +16,7 @@ namespace Objects
         public User? user { get; set; }
         public Server? Server { get; set; }
         public string? Database { get; set; }
+        public string? License { get; set; }
     }
     public class Subscription
     {

@@ -8,7 +8,6 @@ namespace Objects
 {
     public class Dossier : Identity
     {
-        //public Employee? Employee { get; set; }
         public int? Employeeid { get; set; }
         public DateTime Date { get; set; }
         public Correspondence? Document { get; set; }

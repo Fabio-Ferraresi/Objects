@@ -13,10 +13,47 @@
         public decimal WithHolding { get; set; }
         public List<InvoiceDetail>? Details { get; set; }
         public List<InvoiceFinance>? Finance { get; set; }
+        public InvoiceSummary? Summary { get; set; }
 
         //public List<Secondary.StockDetail> Stock { get; set; }
 
     }
 
+    public class InvoiceDetail : Identity
+    {
+        public Product? Item { get; set; }
+        public Period? Period { get; set; }
+        public string? Description { get; set; }
+        public decimal Price { get; set; }
+        public decimal Quantity { get; set; }
+        public decimal Amount { get; set; }
+    }
+
+    public class InvoiceFinance : Identity
+    {
+        public decimal? Amount { get; set; }
+        public Receipt? Receipt { get; set; }
+        public Receipt? Check { get; set; }
+
+    }
+
+    public class InvoiceSummary
+    {
+        public decimal? Total { get; set; }
+        public decimal? TotalVat { get; set; }
+        public decimal? TotalAmount { get; set; }
+        public decimal? TotalWithHolding { get; set; }
+        public decimal? Net { get; set; }
+    }
+
+    public class InvoiceHeader
+    {
+
+        public string? Account { get; set; }
+        public string? Name { get; set; }
+        public string? iName { get; set; }
+        public DateTime? Date { get; set; }
+
+    }
 }
 

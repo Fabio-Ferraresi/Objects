@@ -60,6 +60,7 @@ namespace Objects
         public string Endpoint { get; set; }
         public string Payload { get; set; }
         public string Namefrom { get; set; }
+        public string Period { get; set; }
     }
     public class Panel
     {

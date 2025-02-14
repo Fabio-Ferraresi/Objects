@@ -18,6 +18,7 @@ namespace Objects
         public Role? Role { get; set; }
         public Setting? Settings { get; set; }
         public Period? Period { get; set; }
+        public List<Period>? Periods { get; set; }
 
         public bool? PeriodFilter { get; set; } = true;
         public int Language { get; set; }
