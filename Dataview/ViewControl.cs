@@ -104,6 +104,7 @@ namespace Objects
         public string? Format { get; set; }
         public string? Align { get; set; }
         public string? Sort { get; set; }
+        public bool HasTemplate { get; set; }
     }
 
     public class Tab

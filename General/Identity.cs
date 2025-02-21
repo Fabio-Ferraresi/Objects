@@ -7,6 +7,5 @@
         public Account? Account { get; set; }
         public String? StringId { get; set; }
 
-
     }
 }
