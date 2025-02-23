@@ -13,6 +13,13 @@ namespace Objects
         public DateTime DateEnd { get; set; }
         public string? Company { get; set; }
         public string? Title { get; set; }
+        public string? City { get; set; }
         public string? Remark { get; set; }
+        public List<Resposibility>? Responsibilities { get; set; }
+    }
+
+    public class Resposibility
+    {
+        public string? Text { get; set; }
     }
 }

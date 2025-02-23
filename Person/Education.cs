@@ -16,5 +16,6 @@ namespace Objects
         public string? Result { get; set; }
         public string? Reference { get; set; }
         public string? Remark { get; set; }
+        public string? City { get; set; }
     }
 }

@@ -76,6 +76,7 @@ namespace Objects
         public string Datasource { get; set; }
         public Features Features { get; set; } = new Features();
         public List<Column> Columns { get; set; } = new List<Column>();
+        public List<Column> Elements { get; set; } = new List<Column>();
         public List<Tab> Tabs { get; set; } = new List<Tab>();
         public CntxMenu ContextMenu { get; set; } = new CntxMenu();
 

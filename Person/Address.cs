@@ -14,4 +14,27 @@ namespace Objects
         public List<Card>? Cards { get; set; }
         public string? xml { get; set; }
     }
+
+    public class Contact : Identity
+    {
+        public string? Title { get; set; }
+        public string? Kinship { get; set; }
+        public string? Company { get; set; }
+        public List<Card>? Cards { get; set; }
+    }
+
+    public class Card
+    {
+        public int id { get; set; }
+        public DateTime Date { get; set; }
+        public List<CardItem>? Items { get; set; }
+    }
+
+    public class CardItem
+    {
+        public string? id { get; set; }
+        public string? Item { get; set; }
+        public string? Value { get; set; }
+    }
+
 }
