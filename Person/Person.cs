@@ -16,7 +16,7 @@ namespace Objects
         public List<Experience>? Experience { get; set; }
         public List<IdDoc>? Documents { get; set; }
         public List<Card>? Cards { get; set; }
-        public List<Contact>? Contact { get; set; }
+        public List<Contact>? Contacts { get; set; }
         public List<Skills>? Skills { get; set; }
         public List<Contact>? Reference { get; set; }
         public List<Person>? Dependant { get; set; }

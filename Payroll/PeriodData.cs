@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Objects
 {
-    public class PayslipData
+    public class PeriodData
     {
         public int id { get; set; }
         public Period? Period { get; set; }

@@ -15,7 +15,6 @@ namespace Objects
         public string? Tin { get; set; }
         public List<Identity>? Section { get; set; }
         public List<Related>? Related { get; set; }
-        //public List<Event>? Holidays { get; set; }
         public string? Address { get; set; }
         public Registration? Registration { get; set; }
         public List<DocumentFile>? Documents { get; set; }
@@ -25,7 +24,8 @@ namespace Objects
         public string? Configuration { get; set; }
         public Brand? Branding { get; set; }
         public string? Guid { get; set; }
-       
+        public List<Contact>? Contacts { get; set; }
+
     }
 
     public class Related 
