@@ -10,11 +10,12 @@ namespace Objects
     public class IdDoc : Identity
     {
         public int id { get; set; }
+        public int xid { get; set; }
         public string? Name { get; set; }
         public string? StringId { get; set; }
         public DateTime? IssueDate { get; set; }
         public DateTime? ExpiryDate { get; set; }
         public string? Issuer { get; set; }
-        public string? Image { get; set; }
+        public string? guid { get; set; }
     }
 }

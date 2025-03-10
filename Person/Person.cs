@@ -20,7 +20,9 @@ namespace Objects
         public List<Skills>? Skills { get; set; }
         public List<Contact>? Reference { get; set; }
         public List<Person>? Dependant { get; set; }
-        public XDocument Xml { get; set; }
+        public string? Notes { get; set; }
+        public string? guid { get; set; }
+        public string? Xml { get; set; }
     }
 
     public class Bio : Identity
@@ -39,6 +41,7 @@ namespace Objects
         public string? Certification { get; set; }
         public string? Languages { get; set; }
         public string? Tin { get; set; }
+
     }
 
 

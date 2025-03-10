@@ -13,6 +13,7 @@ namespace Objects
         public string? guid { get; set; }
         public string? data { get; set; }
         public int filetype { get; set; }
+        public string? collection { get; set; }
         public User? user { get; set; }
     }
 }

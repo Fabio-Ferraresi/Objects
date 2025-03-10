@@ -19,7 +19,7 @@ namespace Objects
     {
         public string? Title { get; set; }
         public string? Kinship { get; set; }
-        public string? Company { get; set; }
+        public string? Name { get; set; }
         public List<Card>? Cards { get; set; }
     }
 

@@ -19,6 +19,11 @@ namespace Objects
 
     }
 
-
+    public class PeriodData
+    {
+        public int id { get; set; }
+        public Period? Period { get; set; }
+        public string? xml { get; set; }
+    }
 
 }
