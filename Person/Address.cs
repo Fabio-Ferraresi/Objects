@@ -28,6 +28,7 @@ namespace Objects
         public int id { get; set; }
         public DateTime Date { get; set; }
         public List<CardItem>? Items { get; set; }
+        public Component? Component { get; set; }
     }
 
     public class CardItem
@@ -35,6 +36,7 @@ namespace Objects
         public string? id { get; set; }
         public string? Item { get; set; }
         public string? Value { get; set; }
+        public string? Tag { get; set; }
     }
 
 }

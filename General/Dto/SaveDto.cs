@@ -21,6 +21,7 @@ namespace Objects
         public int Field { get; set; }
         public object? Value { get; set; }
         public byte[]? BValue { get; set; }
+        public bool Unique { get; set; } = true;
     }
     public class SetData
     {

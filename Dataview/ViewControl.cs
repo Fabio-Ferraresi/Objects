@@ -78,6 +78,7 @@ namespace Objects
         public List<Column> Columns { get; set; } = new List<Column>();
         public List<Column> Elements { get; set; } = new List<Column>();
         public List<Tab> Tabs { get; set; } = new List<Tab>();
+        public List<Card> Cards { get; set; } = new List<Card>();
         public CntxMenu ContextMenu { get; set; } = new CntxMenu();
 
     }
