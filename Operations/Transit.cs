@@ -7,11 +7,30 @@ namespace Objects
         public DateTime? Date { get; set; }
         public Company? Company { get; set; }
         public Company? Stakeholder { get; set; }
-        public decimal Amount { get; set; }
-        public List<TransitDetail>? Details { get; set; }
+        public string? xDetails { get; set; }
         public List<Dossier>? Dossier { get; set; }
-        public List<Declaration>? Declarations { get; set; }
         public List<DocumentFile>? Documents { get; set; }
+        public List<Container>? Packing { get; set; }
+        public List<Declaration>? Declarations { get; set; }
+    }
+
+    public class Container
+    {
+        public int id { get; set; }
+        public string? Name { get; set; }
+        public string? type { get; set; }
+        public string? size { get; set; }
+        public List<Package> Packages { get; set; }
+    }
+
+    public class Package
+    {
+        public int id { get; set; }
+        public string? Name { get; set; }
+        public string? Packages { get; set; }
+        public string? Weight { get; set; }
+        public string? Description { get; set; }
+
     }
 
     public class TransitDetail : Identity
@@ -32,16 +51,52 @@ namespace Objects
     public class Declaration : Identity
     {
         public DateTime? Date { get; set; }
-        public decimal Amount { get; set; }
-        public decimal DutyRate { get; set; }
-        public int DutyTax { get; set; }
+        public string? Currency { get; set; }
+        public decimal Exchange { get; set; }
+        public List<Overhead>? Overhead { get; set; }
+        public List<CustomsTax>? CustomsTaxes { get; set; }
     }
+
+    public class Overhead
+    {
+        public string? Type { get; set; }
+        public string? Name { get; set; }
+        public decimal Amount1 { get; set; }
+        public decimal Amount2 { get; set; }
+        public string? Currency { get; set; }
+        public string? DocName { get; set; }
+
+    }
+
+    public class CustomsTax
+    {
+        public int id { get; set; }
+        public string? HSCode { get; set; }
+        public decimal Amount1 { get; set; }
+        public decimal Amount2 { get; set; }
+        public List<Overhead>? Overhead { get; set; }
+        public List<CustomsRate>? Customs { get; set; }
+    }
+
+    public class CustomsRate
+    {
+        public string? Code { get; set; }
+        public string? Name { get; set; }
+        public decimal Rate { get; set; }
+        public decimal Base { get; set; }
+        public decimal Amount { get; set; }
+
+    }
+
     public class DocumentFile : Identity
     {
         public int Parentid { get; set; }
         public DateTime? Date { get; set; }
+        public decimal Amount { get; set; }
+        public string? Currency { get; set; }
         public string? Remark { get; set; }
         public bool? Status { get; set; }
+        public string? Guid { get; set; }
 
     }
 

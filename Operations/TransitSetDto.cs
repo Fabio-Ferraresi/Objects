@@ -12,6 +12,7 @@ namespace Objects
         public int Parentid { get; set; }
         public Account? Account { get; set; }
         public DateTime? Date { get; set; }
+        public decimal Amount { get; set; }
         public string? Name { get; set; }
         public string? File { get; set; }
         public string? Remark { get; set; }
