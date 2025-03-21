@@ -12,6 +12,7 @@ namespace Objects
         public List<DocumentFile>? Documents { get; set; }
         public List<Container>? Packing { get; set; }
         public List<Declaration>? Declarations { get; set; }
+        public Person? Operator { get; set; }
     }
 
     public class Container
