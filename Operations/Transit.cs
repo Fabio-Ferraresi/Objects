@@ -19,8 +19,8 @@ namespace Objects
     {
         public int id { get; set; }
         public string? Name { get; set; }
-        public string? type { get; set; }
-        public string? size { get; set; }
+        public string? Type { get; set; }
+        public string? Size { get; set; }
         public List<Package> Packages { get; set; }
     }
 

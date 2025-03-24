@@ -14,6 +14,7 @@ namespace Objects
         public string? data { get; set; }
         public int filetype { get; set; }
         public string? collection { get; set; }
+        public string? stringid { get; set; }
         public User? user { get; set; }
     }
 }
