@@ -16,5 +16,6 @@ namespace Objects
         public string? collection { get; set; }
         public string? stringid { get; set; }
         public User? user { get; set; }
+        public string? Xml { get; set; }
     }
 }

@@ -8,11 +8,20 @@ namespace Objects
         public Company? Company { get; set; }
         public Company? Stakeholder { get; set; }
         public string? xDetails { get; set; }
+        public List<Commitment>? Commitment { get; set; }
         public List<Dossier>? Dossier { get; set; }
         public List<DocumentFile>? Documents { get; set; }
         public List<Container>? Packing { get; set; }
         public List<Declaration>? Declarations { get; set; }
         public Person? Operator { get; set; }
+    }
+
+    public class Commitment
+    {
+        public int id { get; set; }
+        public string? Name { get; set; }
+        public DateTime? Date { get; set; }
+        public DocumentFile? Document { get; set; }
     }
 
     public class Container

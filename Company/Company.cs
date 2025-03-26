@@ -17,15 +17,15 @@ namespace Objects
         public List<Related>? Related { get; set; }
         public string? Address { get; set; }
         public Registration? Registration { get; set; }
-        public List<DocumentFile>? Documents { get; set; }
+        public List<IdDoc>? Documents { get; set; }
+        public List<Contact>? Contacts { get; set; }
         public XDocument? Settings { get; set; }
         public string? Rates { get; set; }
         public string? Policy { get; set; }
         public string? Configuration { get; set; }
         public Brand? Branding { get; set; }
         public string? Guid { get; set; }
-        public List<Contact>? Contacts { get; set; }
-
+        public string? Xml { get; set; }
     }
 
     public class Related 

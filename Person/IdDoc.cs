@@ -11,6 +11,7 @@ namespace Objects
     {
         public int id { get; set; }
         public int xid { get; set; }
+        public string? Type { get; set; }
         public string? Name { get; set; }
         public string? StringId { get; set; }
         public DateTime? IssueDate { get; set; }
