@@ -15,6 +15,7 @@ namespace Objects
     public class Nodes
     {
         public List<Node> NodesList { get; set; } = new List<Node>();
+        
     }
 
     public class Node
@@ -22,13 +23,14 @@ namespace Objects
         public int AccountId { get; set; }
         public int Id { get; set; }
         public int NodeId { get; set; }
-        public string stringid { get; set; }
-        public string Name { get; set; }
+        public string? stringid { get; set; }
+        public string? Name { get; set; }
         public OnNode? OnNode { get; set; }
         public OnLeaf? OnLeaf { get; set; }
         public OnExpand? OnExpand { get; set; }
         public dynamic? DRecords { get; set; }
         public List<object>? Records { get; set; }
+        public string? Xml { get; set; }
     }
 
     public class OnNode
