@@ -10,7 +10,7 @@ namespace Objects
     public class IdDoc : Identity
     {
         public int id { get; set; }
-        public int xid { get; set; }
+        public string xid { get; set; }
         public string? Type { get; set; }
         public string? Name { get; set; }
         public string? StringId { get; set; }

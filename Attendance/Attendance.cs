@@ -18,7 +18,8 @@ namespace Objects
         public List<Contract>? Contracts { get; set; }
         public int ExpectedMinutes { get; set; }
         public int ActualMinutes { get; set; }
-  
+        public string? Xml { get; set; }
+
     }
 }
 

@@ -131,6 +131,7 @@ namespace Objects
         public bool Check { get; set; }
         public string Id { get; set; }
         public string Group { get; set; }
+        public int state { get; set; } = 1;
     }
 
     public class Properties

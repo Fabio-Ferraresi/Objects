@@ -56,4 +56,25 @@ namespace Objects
         public string? Level { get; set; }
         public string? Description { get; set; }
     }
+
+    public class SelectionOpt 
+    {
+        public List<SelectionOptions>? SelectionOptions { get; set; }
+        public string? Xml { get; set; }
+    }
+
+    public class SelectionOptions
+    {
+        public string? name { get; set; }
+        public List<SelectionOption>? options { get; set; }
+
+    }
+
+    public class SelectionOption
+    {
+        public string? label { get; set; }
+        public string? stringid { get; set; }
+    }
+
+
 }
