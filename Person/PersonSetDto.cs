@@ -9,7 +9,7 @@ namespace Objects
     public class PersonSetDto: Identity
     {
         public DateTime? Date { get; set; }
-        public List<IdDoc>? Document { get; set; }
+        public List<IdDoc>? Documents { get; set; }
         public string? email { get; set; }
         public string? guid { get; set; }
         public string? image { get; set; }
