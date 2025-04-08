@@ -15,8 +15,9 @@ namespace Objects
         public string? xml { get; set; }
     }
 
-    public class Contact : Identity
+    public class Contact
     {
+        public int id { get; set; }
         public string? Type { get; set; }
         public string? Title { get; set; }
         public string? Name { get; set; }
@@ -35,8 +36,10 @@ namespace Objects
     {
         public int? id { get; set; }
         public string? Item { get; set; }
+        public string? stringid { get; set; }
         public string? Value { get; set; }
         public string? Tag { get; set; }
+        public bool ShowTag { get; set; }
     }
 
 }

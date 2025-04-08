@@ -7,15 +7,15 @@ using System.Threading.Tasks;
 
 namespace Objects
 {
-    public class IdDoc : Identity
+    public class IdDoc
     {
         public int id { get; set; }
-        public string xid { get; set; }
+        public string? xid { get; set; }
         public string? Type { get; set; }
         public string? Name { get; set; }
         public string? StringId { get; set; }
-        public DateTime? IssueDate { get; set; }
-        public DateTime? ExpiryDate { get; set; }
+        public DateTime IssueDate { get; set; }
+        public DateTime ExpiryDate { get; set; }
         public string? Issuer { get; set; }
         public string? guid { get; set; }
     }

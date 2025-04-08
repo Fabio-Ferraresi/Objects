@@ -10,7 +10,7 @@ namespace Objects
     public class ImageSetDto
     {
         public int id { get; set; }
-        public string xid { get; set; }
+        public string? xid { get; set; }
         public string? guid { get; set; }
         public string? data { get; set; }
         public int filetype { get; set; }

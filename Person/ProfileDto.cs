@@ -10,11 +10,12 @@ namespace Objects
     {
         public int id { get; set; }
         public Bio? Bio { get; set; }
-        public List<Education>? Education { get; set; }
-        public List<Experience>? Experience { get; set; }
-        public List<IdDoc>? Documents { get; set; }
-        public List<Contact>? Contacts { get; set; }
-        public List<Skills>? Skills { get; set; }
+        public Education? Education { get; set; }
+        public Experience? Experience { get; set; }
+        public IdDoc? Document { get; set; }
+        public Contact? Contact { get; set; }
+        public Skills? Skill { get; set; }
+        public bool? Delete { get; set; }
         public User? user { get; set; }
     }
 }
