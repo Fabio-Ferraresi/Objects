@@ -19,14 +19,15 @@ namespace Objects
     {
         public int id { get; set; }
         public string? Type { get; set; }
-        public string? Title { get; set; }
-        public string? Name { get; set; }
         public List<Card>? Cards { get; set; }
+        public int SelectedCard { get; set; } = 1;
     }
 
     public class Card
     {
         public int id { get; set; }
+        public string? Name { get; set; }
+        public string? Title { get; set; }
         public DateTime Date { get; set; }
         public List<CardItem>? Items { get; set; }
         public Component? Component { get; set; }

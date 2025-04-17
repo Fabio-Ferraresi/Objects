@@ -16,6 +16,7 @@ namespace Objects
         public Contact? Contact { get; set; }
         public Skills? Skill { get; set; }
         public bool? Delete { get; set; }
+        public bool? isEditing { get; set; }
         public User? user { get; set; }
     }
 }
