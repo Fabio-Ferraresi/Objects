@@ -9,7 +9,10 @@ namespace Objects
     public class ProfileDto
     {
         public int id { get; set; }
-        public Bio? Bio { get; set; }
+        public string? type { get; set; }
+        public Personal? Personal { get; set; }
+        public IdDoc? Picture { get; set; }
+        public IdDoc? Curriculum { get; set; }
         public Education? Education { get; set; }
         public Experience? Experience { get; set; }
         public IdDoc? Document { get; set; }

@@ -17,6 +17,7 @@ namespace Objects
 
     public class SetDataItem
     {
+        public string? StringId { get; set; }
         public int Object { get; set; }
         public int Field { get; set; }
         public object? Value { get; set; }

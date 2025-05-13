@@ -39,7 +39,8 @@ namespace Objects
     public class PComponent
     {
         [XmlAttribute] public string? type { get; set; }
-        [XmlAttribute] public string? name { get; set; } 
+        [XmlAttribute] public string? name { get; set; }
+        [XmlAttribute] public string? stringid { get; set; }
         [XmlAttribute] public int length { get; set; }
         [XmlAttribute] public int width { get; set; }
         [XmlAttribute] public int thickness { get; set; }
@@ -48,6 +49,7 @@ namespace Objects
         [XmlAttribute] public int bend { get; set; }
         [XmlAttribute] public int polish { get; set; }
         [XmlAttribute] public int paint { get; set; }
+        [XmlAttribute] public int punch { get; set; }
         [XmlAttribute] public decimal cost { get; set; }
 
     }

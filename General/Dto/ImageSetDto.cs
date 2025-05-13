@@ -10,13 +10,24 @@ namespace Objects
     public class ImageSetDto
     {
         public int id { get; set; }
+        public string? xroot { get; set; }
+        public string? xnode { get; set; }
+        public string? xtype { get; set; }
         public string? xid { get; set; }
         public string? guid { get; set; }
         public string? data { get; set; }
-        public int filetype { get; set; }
-        public string? collection { get; set; }
-        public string? stringid { get; set; }
+        public int field { get; set; }
+        public int imgfield { get; set; }
+        public int xmlfield { get; set; }
+        public bool? Xmlexist { get; set; }
+        public List<XmlAttribute>? XmlAttributes { get; set; }
         public User? user { get; set; }
-        public string? Xml { get; set; }
     }
+    public class XmlAttribute
+    {
+        public string? name { get; set; }
+        public string? value { get; set; }
+        public bool hasguid { get; set; }
+    }
+
 }
