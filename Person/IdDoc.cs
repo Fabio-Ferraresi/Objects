@@ -10,8 +10,10 @@ namespace Objects
     public class IdDoc
     {
         public int id { get; set; }
+        public string? xroot { get; set; }
+        public string? xnode { get; set; }
         public string? xid { get; set; }
-        public int Field { get; set; }
+        public int field { get; set; }
         public string? Type { get; set; }
         public string? Name { get; set; }
         public string? StringId { get; set; }

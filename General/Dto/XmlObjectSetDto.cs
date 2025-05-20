@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Objects
 {
-    public class ImageSetDto
+    public class XmlObjectSetDto
     {
         public int id { get; set; }
         public string? xroot { get; set; }
