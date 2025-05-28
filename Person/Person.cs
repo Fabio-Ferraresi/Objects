@@ -93,6 +93,7 @@ namespace Objects
 
     public class SelectionOption
     {
+        public int id { get; set; }
         public string? label { get; set; }
         public string? stringid { get; set; }
     }

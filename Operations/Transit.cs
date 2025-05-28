@@ -1,12 +1,13 @@
-﻿using System.Xml.Linq;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Xml.Linq;
 
 namespace Objects
 {
     public class Transit: Identity
-    {
-        public DateTime? Date { get; set; }
-        public Company? Company { get; set; }
+    {      
         public Company? Stakeholder { get; set; }
+        public Company? Company { get; set; }
+        public DateTime? Date { get; set; }   
         public string? xDetails { get; set; }
         public List<Commitment>? Commitment { get; set; }
         public List<Dossier>? Dossier { get; set; }

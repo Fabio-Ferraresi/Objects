@@ -6,7 +6,9 @@ namespace Objects
         public int id { get; set; }
         public int Accountid { get; set; }
         public int Info { get; set; }
-        public User? user { get; set; }
+        public string? Collection { get; set; }
+        public string? Format { get; set; }
+        public User? User { get; set; }
         public int Redis { get; set; }
     }
 

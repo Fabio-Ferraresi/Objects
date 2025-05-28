@@ -26,6 +26,7 @@ namespace Objects
         public Brand? Branding { get; set; }
         public string? Guid { get; set; }
         public string? Xml { get; set; }
+        public string DisplayName => $"{Name} ({Tin})";
     }
 
     public class Related 

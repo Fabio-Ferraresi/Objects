@@ -136,10 +136,10 @@ namespace Objects
 
     public class Properties
     {
-        public string Width { get; set; }
+        public string? Width { get; set; }
         public Aspect Aspect { get; set; } = new Aspect();
         public Location Location { get; set; } = new Location();
-
+        public string? Format { get; set; }
     }
 
     public class Control

@@ -20,12 +20,16 @@ namespace Objects
         public string? StringId { get; set; }
         public int Object { get; set; }
         public int Field { get; set; }
+        public string? FieldName { get; set; }
         public object? Value { get; set; }
         public byte[]? BValue { get; set; }
         public bool Unique { get; set; } = true;
     }
     public class SetData
     {
+        public bool isNew { get; set; }
+        public string? Collection { get; set; }
+        public int Match { get; set; }
         public List<SetDataItem>? items { get; set; }
         public User? user { get; set; }
     }
