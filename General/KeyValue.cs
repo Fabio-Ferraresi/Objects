@@ -8,7 +8,7 @@ namespace Objects
 {
     public class KeyValue
     {
-        public int? id { get; set; }
+        public int id { get; set; }
         public string? Value { get; set; }
     }
 }

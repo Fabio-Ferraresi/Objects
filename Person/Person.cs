@@ -24,6 +24,7 @@ namespace Objects
         public string? Notes { get; set; }
         public string? guid { get; set; }
         public string? Xml { get; set; }
+        public string DisplayName => $"{Name}";
     }
 
     public class Personal
@@ -94,8 +95,10 @@ namespace Objects
     public class SelectionOption
     {
         public int id { get; set; }
-        public string? label { get; set; }
+        public string? Name { get; set; }
         public string? stringid { get; set; }
+        public string DisplayName => $"{Name}";
+
     }
 
 

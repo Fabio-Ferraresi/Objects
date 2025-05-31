@@ -1,4 +1,6 @@
-﻿namespace Objects
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace Objects
 {
     public class Identity
     {
