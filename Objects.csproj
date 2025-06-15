@@ -12,7 +12,7 @@
     <Authors>FabioFerraresi</Authors>
     <Description>Fox Objects</Description>
     <AssemblyVersion></AssemblyVersion>
-    <Version>2.0.2</Version>
+    <Version>2.0.3</Version>
     <FileVersion></FileVersion>
     <ErrorReport>prompt</ErrorReport>
   </PropertyGroup>
