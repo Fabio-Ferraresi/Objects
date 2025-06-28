@@ -10,6 +10,7 @@ namespace Objects
     public class XmlObjectSetDto
     {
         public int id { get; set; }
+        public string? xml { get; set; }
         public string? xroot { get; set; }
         public string? xnode { get; set; }
         public string? xtype { get; set; }

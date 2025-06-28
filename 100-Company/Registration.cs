@@ -10,8 +10,10 @@ namespace Objects
 {
     public class Registration:Identity
     {
+        public int xfield { get; set; }
         public Country? Country  { get; set; }
         public DateTime? Commencement { get; set; }
-        public string? Settings { get; set; }
+        public Brand? Branding { get; set; }
+        public string? xml { get; set; }
     }
 }
