@@ -16,5 +16,7 @@ namespace Objects
         public string? Value { get; set; }
         public string? xml { get; set; }
         public int xfield { get; set; }
+        public int relationfield { get; set; }
+        public string? image { get; set; }
     }
 }
