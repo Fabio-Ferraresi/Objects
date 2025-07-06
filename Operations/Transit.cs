@@ -11,7 +11,8 @@ namespace Objects
         public string? xDetails { get; set; }
         public List<Commitment>? Commitment { get; set; }
         public List<Dossier>? Dossier { get; set; }
-        public List<DocumentFile>? Documents { get; set; }
+        public XTreeDto? Documents { get; set; }
+        //public Dictionary<string,List<DocumentFile>>? Documents { get; set; }
         public List<Container>? Packing { get; set; }
         public List<Declaration>? Declarations { get; set; }
         public Person? Operator { get; set; }
