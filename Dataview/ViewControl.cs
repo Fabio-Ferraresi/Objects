@@ -82,9 +82,17 @@ namespace Objects
         public List<Tab> Tabs { get; set; } = new List<Tab>();
         public List<Card> Cards { get; set; } = new List<Card>();
         public CntxMenu ContextMenu { get; set; } = new CntxMenu();
+        public List<Control> Controls { get; set; } = new List<Control>();
 
     }
 
+    public class Control
+    {
+        public string Name { get; set; }
+        public string Type { get; set; }
+        public Component Component { get; set; }
+    }
+  
     public class Features
     {
         public bool Sorting { get; set; } = false;
@@ -108,6 +116,7 @@ namespace Objects
         public string? Format { get; set; }
         public string? Align { get; set; }
         public string? Sort { get; set; }
+        public string? Where { get; set; }
         public bool HasTemplate { get; set; }
     }
 
@@ -142,13 +151,6 @@ namespace Objects
         public string? Format { get; set; }
     }
 
-    public class Control
-    {
-        public string Id { get; set; }
-        public string Type { get; set; }
-        public Properties Properties { get; set; } = new Properties();
-        public Content Content { get; set; } = new Content();
-    }
 
     public class Aspect
     {

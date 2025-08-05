@@ -14,6 +14,7 @@
         public List<InvoiceDetail>? Details { get; set; }
         public List<InvoiceFinance>? Finance { get; set; }
         public InvoiceSummary? Summary { get; set; }
+        public bool IsPeriodBased { get; set; }
 
         //public List<Secondary.StockDetail> Stock { get; set; }
 

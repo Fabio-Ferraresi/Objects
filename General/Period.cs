@@ -11,8 +11,8 @@ namespace Objects
         public int id { get; set; }
         public Account? Account { get; set; }
         public string? Name { get; set; }
-        public DateTime DateStart { get; set; }
-        public DateTime DateEnd { get; set; }
+        public DateTime? DateStart { get; set; }
+        public DateTime? DateEnd { get; set; }
         public int serial { get; set; }
         public List<Period>? SubPeriods { get; set; }
         public List<PeriodData>? Payslips { get; set; }
