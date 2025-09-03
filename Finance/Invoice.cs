@@ -20,8 +20,11 @@
 
     }
 
-    public class InvoiceDetail : Identity
+    public class InvoiceDetail
     {
+        public int id { get; set; }
+        public string? Name { get; set; }
+        public Account? Account { get; set; }
         public Product? Item { get; set; }
         public Period? Period { get; set; }
         public string? Description { get; set; }
@@ -49,12 +52,26 @@
 
     public class InvoiceHeader
     {
-
-        public string? Account { get; set; }
+       public string? Account { get; set; }
         public string? Name { get; set; }
         public string? iName { get; set; }
         public DateTime? Date { get; set; }
 
+    }
+
+    public class FinanceDetail
+    {
+        public int id { get; set; }
+        public string Account { get; set; }
+        public string Receipt { get; set; }
+        public decimal? Debit { get; set; }
+        public decimal? Credit { get; set; }
+    }
+
+    public class AmountDetail
+    {
+        public string? Label { get; set; }
+        public decimal? Value { get; set; }
     }
 }
 

@@ -7,16 +7,8 @@ using System.Xml.Serialization;
 
 namespace Objects
 {
-    public class Model
-    {
-        [XmlAttribute] public string id { get; set; }
-        [XmlAttribute] public string? stringid { get; set; }
-        [XmlAttribute] public string? version { get; set; }
-        [XmlElement("Subassembly")] public List<SubAssembly>? Assemblies { get; set; }
-        public string Selected { get; set; }
-    }
 
-    public class SubAssembly
+    public class Assembly
     {
         [XmlAttribute] public string id { get; set; }
         [XmlAttribute] public string name { get; set; }
@@ -24,7 +16,7 @@ namespace Objects
         [XmlAttribute] public string stringid { get; set; }
         [XmlAttribute] public string? version { get; set; }
         [XmlAttribute] public int qt { get; set; }
-        [XmlElement("SubAssembly")] public List<SubAssembly>? Assemblies { get; set; }
+        [XmlElement("Assembly")] public List<Assembly>? Assemblies { get; set; }
         [XmlElement("Part")] public List<Part>? Parts { get; set; }
     }
 
@@ -33,6 +25,7 @@ namespace Objects
         [XmlAttribute] public string name { get; set; }
         [XmlAttribute] public string stringid { get; set; }
         [XmlAttribute] public int qt { get; set; }
+        [XmlAttribute] public int unit { get; set; }
         [XmlElement("Component")] public List<PComponent>? Components { get; set; }
     }
 

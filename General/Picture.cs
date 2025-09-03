@@ -18,5 +18,6 @@ namespace Objects
         public int xfield { get; set; }
         public int relationfield { get; set; }
         public string? image { get; set; }
+        public bool blank { get; set; }
     }
 }

@@ -12,7 +12,7 @@ namespace Objects
         public Employee? Employee { get; set; }
         public Period? Period { get; set; } = new Period();
         public User? user { get; set; }
-        public Dictionary<string, string>? method { get; set; } = new Dictionary<string, string>();
+        public Dictionary<string, string>? method { get; set; } = null;
         public List<Event> events { get; set; } = new List<Event>();
         public List<Proclamation> rules { get; set; } = new List<Proclamation>();
         public Dictionary<string, List<Proclamation>>? rule { get; set; } = new Dictionary<string, List<Proclamation>>();

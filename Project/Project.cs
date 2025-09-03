@@ -8,6 +8,9 @@ namespace Objects
 {
     public class Project:Identity
     {
+        public Company? Stakeholder { get; set; }
+        public DateTime StartDate { get; set; }
+        public DateTime EndDate { get; set; }
         public decimal? Quota { get; set; }
     }
     public class TaskData
@@ -15,6 +18,7 @@ namespace Objects
         public int Id { get; set; }
         public int TaskId { get; set; }
         public string TaskName { get; set; }
+        public Company? Stakeholder { get; set; }
         public DateTime StartDate { get; set; }
         public DateTime EndDate { get; set; }
         public int Duration { get; set; }

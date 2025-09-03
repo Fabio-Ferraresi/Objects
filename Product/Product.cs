@@ -6,7 +6,7 @@ namespace Objects
         public string? Description { get; set; }
         public string? Dimensions { get; set; }
         public decimal Price { get; set; }
-        public SubAssembly? Model { get; set; }
+        public Assembly? Model { get; set; }
         public Part? Part { get; set; }
         public string xml { get; set; }
         public string Parent { get; set; }
