@@ -10,4 +10,15 @@
         public Part? Part { get; set; }// Model ID
         public List<TreeNode> Children { get; set; } = new(); // Child nodes
     }
+
+    public class FileItem
+    {
+        public int Id { get; set; }
+        public Guid StreamId { get; set; }
+        public string DirectoryPath { get; set; }
+        public string FileName { get; set; }
+        public byte[] FileData { get; set; }
+        public bool IsFolder { get; set; }
+        public List<FileItem> Children { get; set; } = new();
+    }
 }

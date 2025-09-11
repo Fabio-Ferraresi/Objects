@@ -12,7 +12,7 @@ namespace Objects
     {
         [XmlAttribute] public string id { get; set; }
         [XmlAttribute] public string name { get; set; }
-        [XmlAttribute] public string Description { get; set; }
+        [XmlAttribute] public string description { get; set; }
         [XmlAttribute] public string stringid { get; set; }
         [XmlAttribute] public string? version { get; set; }
         [XmlAttribute] public int qt { get; set; }
@@ -23,9 +23,10 @@ namespace Objects
     public class Part
     {
         [XmlAttribute] public string name { get; set; }
+        [XmlAttribute] public string description { get; set; }
         [XmlAttribute] public string stringid { get; set; }
         [XmlAttribute] public int qt { get; set; }
-        [XmlAttribute] public int unit { get; set; }
+        [XmlAttribute] public string unit { get; set; }
         [XmlElement("Component")] public List<PComponent>? Components { get; set; }
     }
 
