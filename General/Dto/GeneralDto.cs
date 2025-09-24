@@ -9,6 +9,7 @@ namespace Objects
         public int Info { get; set; }
         public string? Collection { get; set; }
         public string? Format { get; set; }
+        public FileItem? FileItem { get; set; }
         public User? User { get; set; }
         public int Redis { get; set; }
     }

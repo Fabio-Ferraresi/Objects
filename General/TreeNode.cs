@@ -17,7 +17,9 @@
         public Guid StreamId { get; set; }
         public string DirectoryPath { get; set; }
         public string FileName { get; set; }
+        public string FileType { get; set; }
         public byte[] FileData { get; set; }
+        public string Base64Data { get; set; }
         public bool IsFolder { get; set; }
         public List<FileItem> Children { get; set; } = new();
     }

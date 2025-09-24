@@ -15,7 +15,7 @@
         public List<InvoiceFinance>? Finance { get; set; }
         public InvoiceSummary? Summary { get; set; }
         public bool IsPeriodBased { get; set; }
-
+        public FileItem Attachment { get; set; }
         //public List<Secondary.StockDetail> Stock { get; set; }
 
     }
