@@ -14,7 +14,7 @@
     public class FileItem
     {
         public int Id { get; set; }
-        public Guid StreamId { get; set; }
+        public string StreamId { get; set; }
         public string DirectoryPath { get; set; }
         public string FileName { get; set; }
         public string FileType { get; set; }

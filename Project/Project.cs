@@ -43,6 +43,7 @@ namespace Objects
         [XmlAttribute] public DateTime date { get; set; }
         [XmlAttribute] public string designer { get; set; }
         [XmlAttribute] public string id { get; set; }
+        [XmlAttribute] public string filetype { get; set; }
     }
 
 }
