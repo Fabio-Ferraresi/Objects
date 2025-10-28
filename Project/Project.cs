@@ -64,4 +64,16 @@ namespace Objects
         [XmlAttribute] public string? filetype { get; set; }
     }
 
+    public class ObjectInfo
+    {
+        public string Id { get; set; } = "";
+        public string Layer { get; set; } = "";
+        public string Tag { get; set; } = "";
+        public string Preview { get; set; } = "";
+        public Dictionary<string, string> Attributes { get; set; } = new();
+
+        // Hold extracted extended data / xdata-like values (flattened)
+        public Dictionary<string, string> XData { get; set; } = new();
+    }
+
 }
