@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Xml;
+using System.Xml.Linq;
+using System.Xml.Schema;
 using System.Xml.Serialization;
 
 namespace Objects
@@ -18,6 +21,9 @@ namespace Objects
         [XmlAttribute] public int qt { get; set; }
         [XmlElement("Assembly")] public List<Assembly>? Assemblies { get; set; }
         [XmlElement("Part")] public List<Part>? Parts { get; set; }
+        [XmlElement("text")] public string? Text { get; set; }
+        [XmlElement("RTFtext")] public XmlCData? RTFtext { get; set; }
+        [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; } // New: HTML content preserved inside CDATA under <HTMLtext>
     }
 
     public class Part
@@ -28,8 +34,27 @@ namespace Objects
         [XmlAttribute] public int qt { get; set; }
         [XmlAttribute] public string unit { get; set; }
         [XmlElement("Component")] public List<PComponent>? Components { get; set; }
+        [XmlElement("CostBreakDown")] public CostBreakDown? CostBreakDown { get; set; }
+        [XmlElement("RTFtext")] public XmlCData? RTFtext { get; set; }
+        [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
     }
 
+    public class CostBreakDown
+    {
+        [XmlElement("Item")] public List<CostItem>? Items { get; set; }
+        [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
+    }
+
+    public class CostItem
+    {
+        [XmlAttribute] public string? group { get; set; }
+        [XmlAttribute] public string? id { get; set; }
+        [XmlAttribute] public string? description { get; set; }
+        [XmlAttribute] public decimal quantity { get; set; }
+        [XmlAttribute] public string? unit { get; set; }
+        [XmlAttribute] public decimal price { get; set; }
+        [XmlAttribute] public string? currency { get; set; }
+    }
     public class PComponent
     {
         [XmlAttribute] public string? type { get; set; }
@@ -48,8 +73,51 @@ namespace Objects
 
     }
 
+    public class XmlCData : IXmlSerializable
+    {
+        public string? Value { get; set; }
 
-//
-       
+        public XmlCData() { }
+
+        public XmlCData(string? value) { Value = value; }
+
+        public XmlSchema? GetSchema() => null;
+
+        public void ReadXml(XmlReader reader)
+        {
+            if (reader.IsEmptyElement)
+            {
+                Value = string.Empty;
+                reader.ReadStartElement();
+                return;
+            }
+
+            reader.ReadStartElement();
+            // If there's a CDATA node present, read its value; otherwise read element content as string.
+            if (reader.NodeType == XmlNodeType.CDATA)
+            {
+                Value = reader.Value;
+                reader.Read();
+            }
+            else
+            {
+                Value = reader.ReadContentAsString();
+            }
+            reader.ReadEndElement();
+        }
+
+        public void WriteXml(XmlWriter writer)
+        {
+            if (Value is not null)
+            {
+                writer.WriteCData(Value);
+            }
+        }
+
+        // convenience implicit conversions
+        public static implicit operator string?(XmlCData? c) => c?.Value;
+        public static implicit operator XmlCData?(string? s) => new XmlCData(s);
+    }
+
 
 }
