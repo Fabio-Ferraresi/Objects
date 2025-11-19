@@ -35,6 +35,7 @@ namespace Objects
         [XmlAttribute] public string unit { get; set; }
         [XmlElement("Component")] public List<PComponent>? Components { get; set; }
         [XmlElement("CostBreakDown")] public CostBreakDown? CostBreakDown { get; set; }
+        [XmlElement("LabourCost")] public LabourCost? LabourCost { get; set; }
         [XmlElement("RTFtext")] public XmlCData? RTFtext { get; set; }
         [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
     }
@@ -54,6 +55,20 @@ namespace Objects
         [XmlAttribute] public string? unit { get; set; }
         [XmlAttribute] public decimal price { get; set; }
         [XmlAttribute] public string? currency { get; set; }
+    }
+
+    public class LabourCost
+    {
+        [XmlAttribute] public string unit { get; set; }
+        [XmlAttribute] public string? currency { get; set; }
+        [XmlElement("Rate")] public List<LabourRate>? Items { get; set; }
+        [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
+    }
+
+    public class LabourRate
+    {
+        [XmlAttribute] public DateTime date { get; set; }
+        [XmlAttribute] public decimal amount { get; set; }
     }
     public class PComponent
     {
