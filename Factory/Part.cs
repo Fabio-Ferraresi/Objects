@@ -33,39 +33,57 @@ namespace Objects
         [XmlAttribute] public string stringid { get; set; }
         [XmlAttribute] public int qt { get; set; }
         [XmlAttribute] public string unit { get; set; }
+        [XmlAttribute] public decimal thickness { get; set; }
         [XmlElement("Component")] public List<PComponent>? Components { get; set; }
         [XmlElement("CostBreakDown")] public CostBreakDown? CostBreakDown { get; set; }
-        [XmlElement("LabourCost")] public LabourCost? LabourCost { get; set; }
+        [XmlElement("Cost")] public RateBase? Cost { get; set; }
         [XmlElement("RTFtext")] public XmlCData? RTFtext { get; set; }
         [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
     }
 
     public class CostBreakDown
     {
+        [XmlElement("Output")] public Output? Output { get; set; }
+        [XmlElement("Group")] public List<Groups>? Groups { get; set; }
         [XmlElement("Item")] public List<CostItem>? Items { get; set; }
         [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
+    }
+
+    public class Groups
+    {
+        [XmlAttribute] public string? stringid { get; set; }
+        [XmlAttribute] public string? unit { get; set; }
+        [XmlElement("Item")] public List<CostItem>? Items { get; set; }
+    }
+
+    public class Output
+    {
+        [XmlAttribute] public decimal rate { get; set; }
+        [XmlAttribute] public string? time { get; set; }
     }
 
     public class CostItem
     {
         [XmlAttribute] public string? group { get; set; }
-        [XmlAttribute] public string? id { get; set; }
+        [XmlAttribute] public string? stringid { get; set; }
         [XmlAttribute] public string? description { get; set; }
         [XmlAttribute] public decimal quantity { get; set; }
         [XmlAttribute] public string? unit { get; set; }
         [XmlAttribute] public decimal price { get; set; }
+        [XmlAttribute] public string on { get; set; }
         [XmlAttribute] public string? currency { get; set; }
     }
 
-    public class LabourCost
+    public class RateBase
     {
         [XmlAttribute] public string unit { get; set; }
         [XmlAttribute] public string? currency { get; set; }
-        [XmlElement("Rate")] public List<LabourRate>? Items { get; set; }
+        [XmlElement("Rate")] public List<BaseRate>? Items { get; set; }
         [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
     }
 
-    public class LabourRate
+   
+    public class BaseRate
     {
         [XmlAttribute] public DateTime date { get; set; }
         [XmlAttribute] public decimal amount { get; set; }
