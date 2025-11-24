@@ -43,7 +43,9 @@ namespace Objects
 
     public class CostBreakDown
     {
-        [XmlElement("Output")] public Output? Output { get; set; }
+        [XmlAttribute] public decimal outputrate { get; set; }
+        [XmlAttribute] public string? outputtime { get; set; }
+        [XmlElement("SumGroup")] public SumGroup ? Summary { get; set; }
         [XmlElement("Group")] public List<Groups>? Groups { get; set; }
         [XmlElement("Item")] public List<CostItem>? Items { get; set; }
         [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
@@ -54,6 +56,29 @@ namespace Objects
         [XmlAttribute] public string? stringid { get; set; }
         [XmlAttribute] public string? unit { get; set; }
         [XmlElement("Item")] public List<CostItem>? Items { get; set; }
+    }
+    public class SumGroup
+    {
+        [XmlElement("DirectCost")] public SumItems? DirectCost { get; set; }
+        [XmlElement("Overhead")] public SumItems? Overhead { get; set; }
+        [XmlElement("Profit")] public SumItems? Profit { get; set; }
+    }
+
+    public class SumItems
+    {
+        // store raw CSV as an XML attribute
+        [XmlAttribute("items")] public string? Items { get; set; }
+
+        //provide a parsed list(ignored by XML serializer)
+        //[XmlIgnore]
+        //public List<string> CostsList
+        //{
+        //    get
+        //    {
+        //        if (string.IsNullOrWhiteSpace(Items)) return new List<string>();
+        //        return Items.Split(new[] { ',', ';' }, StringSplitOptions.RemoveEmptyEntries).Select(s => s.Trim()).ToList();
+        //    }
+        //}
     }
 
     public class Output
