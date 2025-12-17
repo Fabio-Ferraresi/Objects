@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Text.Json.Serialization;
 using System.Threading.Tasks;
 using System.Xml;
 using System.Xml.Linq;
@@ -13,12 +14,14 @@ namespace Objects
 
     public class Assembly
     {
-        [XmlAttribute] public string id { get; set; }
-        [XmlAttribute] public string name { get; set; }
-        [XmlAttribute] public string description { get; set; }
-        [XmlAttribute] public string stringid { get; set; }
+        [XmlAttribute] public string? id { get; set; }
+        [XmlAttribute] public string? stringid { get; set; }
+        public Account? Account { get; set; }
+        [XmlAttribute] public string? name { get; set; }
+        [XmlAttribute] public string? description { get; set; }
         [XmlAttribute] public string? version { get; set; }
         [XmlAttribute] public int qt { get; set; }
+        public string? xml { get; set; }
         [XmlElement("Assembly")] public List<Assembly>? Assemblies { get; set; }
         [XmlElement("Part")] public List<Part>? Parts { get; set; }
         [XmlElement("text")] public string? Text { get; set; }
@@ -28,17 +31,19 @@ namespace Objects
 
     public class Part
     {
-        [XmlAttribute] public string name { get; set; }
-        [XmlAttribute] public string description { get; set; }
-        [XmlAttribute] public string stringid { get; set; }
+        [XmlAttribute] public string? name { get; set; }
+        [XmlAttribute] public string? description { get; set; }
+        [XmlAttribute] public string? stringid { get; set; }
         [XmlAttribute] public int qt { get; set; }
-        [XmlAttribute] public string unit { get; set; }
+        [XmlAttribute] public string? unit { get; set; }
         [XmlAttribute] public decimal thickness { get; set; }
         [XmlElement("Component")] public List<PComponent>? Components { get; set; }
         [XmlElement("CostBreakDown")] public CostBreakDown? CostBreakDown { get; set; }
         [XmlElement("Cost")] public RateBase? Cost { get; set; }
         [XmlElement("RTFtext")] public XmlCData? RTFtext { get; set; }
         [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
+        public string? xml { get; set; }
+        public string? Parent { get; set; }
     }
 
     public class CostBreakDown
@@ -95,13 +100,13 @@ namespace Objects
         [XmlAttribute] public decimal quantity { get; set; }
         [XmlAttribute] public string? unit { get; set; }
         [XmlAttribute] public decimal price { get; set; }
-        [XmlAttribute] public string on { get; set; }
+        [XmlAttribute] public string? on { get; set; }
         [XmlAttribute] public string? currency { get; set; }
     }
 
     public class RateBase
     {
-        [XmlAttribute] public string unit { get; set; }
+        [XmlAttribute] public string? unit { get; set; }
         [XmlAttribute] public string? currency { get; set; }
         [XmlElement("Rate")] public List<BaseRate>? Items { get; set; }
         [XmlElement("HTMLtext")] public XmlCData? HTMLtext { get; set; }
@@ -110,6 +115,7 @@ namespace Objects
    
     public class BaseRate
     {
+        [XmlAttribute] public int id { get; set; }
         [XmlAttribute] public DateTime date { get; set; }
         [XmlAttribute] public decimal amount { get; set; }
     }

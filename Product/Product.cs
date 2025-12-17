@@ -8,8 +8,8 @@ namespace Objects
         public decimal Price { get; set; }
         public Assembly? Model { get; set; }
         public Part? Part { get; set; }
-        public string xml { get; set; }
-        public string Parent { get; set; }
+        public string? xml { get; set; }
+        public string? Parent { get; set; }
         public List<Dossier>? Dossier { get; set; }
         public List<Inventory>? Inventory { get; set; }
     }
@@ -24,6 +24,6 @@ namespace Objects
         public decimal Price { get; set; }
         public decimal Quantity { get; set; }
         public decimal Amount { get; set; }
-        public string Location { get; set; }
+        public string? Location { get; set; }
     }
 }
