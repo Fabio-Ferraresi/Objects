@@ -4,6 +4,7 @@ namespace Objects
     public class GeneralDto
     {
         public int id { get; set; }
+        public int parentid { get; set; }
         public int Accountid { get; set; }
         public string? StringId { get; set; }
         public int Info { get; set; }
