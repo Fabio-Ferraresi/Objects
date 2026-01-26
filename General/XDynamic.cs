@@ -6,6 +6,7 @@ using System.Dynamic;
 using System.Globalization;
 using System.Linq;
 using System.Runtime.CompilerServices;
+using System.Text.Json.Serialization;
 using System.Xml.Linq;
 
 namespace Objects
@@ -19,7 +20,10 @@ namespace Objects
         public XItem(IDictionary<string, string> attributes)
         {
             foreach (var kvp in attributes)
-                SetAttribute(kvp.Key, kvp.Value);
+            {
+            SetAttribute(kvp.Key, kvp.Value);
+            }
+
         }
 
         public void SetAttribute(string name, string? value)
@@ -121,7 +125,7 @@ namespace Objects
         public void AddItem(XItem item) => Items.Add(item);
 
         public IEnumerable<XItem> GetItemsByType(string docType) =>
-            Items.Where(item => item.GetAttribute<string>("type")?.Equals(docType, StringComparison.OrdinalIgnoreCase) == true);
+            Items.Where(item => item.GetAttribute<string>("stringid")?.Equals(docType, StringComparison.OrdinalIgnoreCase) == true);
 
         public IEnumerable<XItem> GetItemsWithAttribute(string attributeName) =>
             Items.Where(item => item.HasAttribute(attributeName));
@@ -171,7 +175,7 @@ namespace Objects
 
         public IEnumerable<string> GetAllDocumentTypes() =>
             GetAllItems()
-                .Select(item => item.GetAttribute<string>("type"))
+                .Select(item => item.GetAttribute<string>("stringid"))
                 .Where(type => !string.IsNullOrEmpty(type))
                 .Distinct();
 
@@ -354,6 +358,7 @@ namespace Objects
             set => SetField(ref _properties, value);
         }
 
+        [JsonIgnore]
         public XGroupDto? Parent
         {
             get => _parent;
@@ -377,339 +382,3 @@ namespace Objects
     }
 }
 
-
-
-
-
-//using System;
-//using System.Collections.Generic;
-//using System.Dynamic;
-//using System.Globalization;
-//using System.Linq;
-//using System.Xml.Linq;
-
-//namespace Objects
-//{
-//    /// <summary>
-//    /// Represents a document item with fully dynamic attributes
-//    /// </summary>
-//    public class XItem : DynamicObject
-//    {
-//        private readonly Dictionary<string, object?> _attributes = new();
-
-//        public XItem() { }
-
-//        public XItem(IDictionary<string, string> attributes)
-//        {
-//            foreach (var kvp in attributes)
-//                SetAttribute(kvp.Key, kvp.Value);
-//        }
-
-//        public void SetAttribute(string name, string? value)
-//        {
-//            if (string.IsNullOrEmpty(value))
-//            {
-//                _attributes[name] = null;
-//                return;
-//            }
-
-//            _attributes[name] = ConvertValue(value);
-//        }
-
-//        public T? GetAttribute<T>(string name)
-//        {
-//            if (_attributes.TryGetValue(name, out var value))
-//            {
-//                if (value is T typedValue)
-//                    return typedValue;
-
-//                try
-//                {
-//                    return (T?)Convert.ChangeType(value, typeof(T));
-//                }
-//                catch
-//                {
-//                    return default;
-//                }
-//            }
-//            return default;
-//        }
-
-//        public object? GetAttribute(string name)
-//        {
-//            _attributes.TryGetValue(name, out var value);
-//            return value;
-//        }
-
-//        public bool HasAttribute(string name)
-//        {
-//            return _attributes.ContainsKey(name) && _attributes[name] != null;
-//        }
-
-//        public IEnumerable<string> GetAttributeNames()
-//        {
-//            return _attributes.Keys;
-//        }
-
-//        public IReadOnlyDictionary<string, object?> GetAllAttributes()
-//        {
-//            return _attributes;
-//        }
-
-//        public Dictionary<string, object?> ToDictionary()
-//        {
-//            return new Dictionary<string, object?>(_attributes);
-//        }
-
-//        private object ConvertValue(string value)
-//        {
-//            if (Guid.TryParse(value, out var guid))
-//                return guid;
-
-//            if (DateTime.TryParseExact(value, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var date))
-//                return date;
-
-//            if (decimal.TryParse(value, out var decimalValue))
-//                return decimalValue;
-
-//            if (int.TryParse(value, out var intValue))
-//                return intValue;
-
-//            if (bool.TryParse(value, out var boolValue))
-//                return boolValue;
-
-//            return value;
-//        }
-
-//        public override bool TryGetMember(GetMemberBinder binder, out object? result)
-//        {
-//            result = GetAttribute(binder.Name);
-//            return true;
-//        }
-
-//        public override bool TrySetMember(SetMemberBinder binder, object? value)
-//        {
-//            _attributes[binder.Name] = value;
-//            return true;
-//        }
-
-//        public override IEnumerable<string> GetDynamicMemberNames()
-//        {
-//            return _attributes.Keys;
-//        }
-
-//        public override string ToString()
-//        {
-//            return string.Join(", ", _attributes
-//                .Where(a => a.Value != null)
-//                .Select(kvp =>
-//                {
-//                    var valueStr = kvp.Value switch
-//                    {
-//                        DateTime dt => dt.ToString("yyyy-MM-dd"),
-//                        decimal dec => dec.ToString("N2"),
-//                        _ => kvp.Value?.ToString()
-//                    };
-//                    return $"{kvp.Key}: {valueStr}";
-//                }));
-//        }
-//    }
-
-//    public class XGroup
-//    {
-//        public string StringId { get; set; } = string.Empty;
-//        public List<XItem> Items { get; set; } = new();
-
-//        public XGroup(string stringId)
-//        {
-//            StringId = stringId;
-//        }
-
-//        public void AddItem(XItem item)
-//        {
-//            Items.Add(item);
-//        }
-
-//        public IEnumerable<XItem> GetItemsByType(string docType)
-//        {
-//            return Items.Where(item =>
-//                item.GetAttribute<string>("type")?.Equals(docType, StringComparison.OrdinalIgnoreCase) == true);
-//        }
-
-//        public IEnumerable<XItem> GetItemsWithAttribute(string attributeName)
-//        {
-//            return Items.Where(item => item.HasAttribute(attributeName));
-//        }
-
-//        public IEnumerable<XItem> GetItemsWhereAttributeEquals(string attributeName, object value)
-//        {
-//            return Items.Where(item =>
-//            {
-//                var attrValue = item.GetAttribute(attributeName);
-//                return attrValue?.Equals(value) == true;
-//            });
-//        }
-
-//        public IEnumerable<object> GetUniqueAttributeValues(string attributeName)
-//        {
-//            return Items
-//                .Where(item => item.HasAttribute(attributeName))
-//                .Select(item => item.GetAttribute(attributeName))
-//                .Where(value => value != null)!
-//                .Distinct()!;
-//        }
-
-//        public XGroupDto ToDto()
-//        {
-//            return new XGroupDto
-//            {
-//                StringId = this.StringId,
-//                Items = this.Items.Select(i => i.ToDictionary()).ToList()
-//            };
-//        }
-//    }
-
-//    public class XTree
-//    {
-//        public string Name { get; set; } = string.Empty;
-//        public List<XGroup> XGroups { get; set; } = new();
-
-//        public XTree(string name)
-//        {
-//            Name = name;
-//        }
-
-//        public void AddGroup(XGroup group)
-//        {
-//            XGroups.Add(group);
-//        }
-
-//        public XGroup? GetGroupByStringId(string stringId)
-//        {
-//            return XGroups.FirstOrDefault(g => g.StringId.Equals(stringId, StringComparison.OrdinalIgnoreCase));
-//        }
-
-//        public IEnumerable<XItem> GetAllItems()
-//        {
-//            return XGroups.SelectMany(g => g.Items);
-//        }
-
-//        public IEnumerable<XItem> GetItemsByType(string docType)
-//        {
-//            return XGroups.SelectMany(g => g.GetItemsByType(docType));
-//        }
-
-//        public IEnumerable<string> GetAllDocumentTypes()
-//        {
-//            return GetAllItems()
-//                .Select(item => item.GetAttribute<string>("type"))
-//                .Where(type => !string.IsNullOrEmpty(type))
-//                .Distinct()!;
-//        }
-
-//        public decimal GetTotalAmount()
-//        {
-//            return GetAllItems()
-//                .Where(item => item.HasAttribute("amount"))
-//                .Sum(item => item.GetAttribute<decimal>("amount"));
-//        }
-
-//        public IEnumerable<string> GetAllAttributeNames()
-//        {
-//            return GetAllItems()
-//                .SelectMany(item => item.GetAttributeNames())
-//                .Distinct()
-//                .OrderBy(name => name);
-//        }
-
-//        public IEnumerable<XItem> SearchItemsByAttribute(string attributeName, object value)
-//        {
-//            return GetAllItems().Where(item =>
-//            {
-//                var attrValue = item.GetAttribute(attributeName);
-//                return attrValue?.Equals(value) == true;
-//            });
-//        }
-
-//        public XTreeDto ToDto()
-//        {
-//            return new XTreeDto
-//            {
-//                Name = this.Name,
-//                XGroups = this.XGroups.Select(g => g.ToDto()).ToList()
-//            };
-//        }
-//    }
-
-//    public static class XMLParser
-//    {
-//        public static XTree ParseXmlString(string xmlString, string section)
-//        {
-//            var doc = XDocument.Parse(xmlString);
-//            return ParseElements(doc.Root!, section);
-//        }
-
-//        public static XTree ParseXmlFile(string filePath, string section)
-//        {
-//            var doc = XDocument.Load(filePath);
-//            return ParseElements(doc.Root!, section);
-//        }
-
-//        private static XTree ParseElements(XElement element, string section)
-//        {
-//            var xelement = new XTree(element.Attribute("name")?.Value ?? "");
-
-//            var xmlElement = element.Element(section);
-//            if (xmlElement != null)
-//            {
-//                foreach (var groupElement in xmlElement.Elements("Group"))
-//                {
-//                    var group = ParseGroup(groupElement);
-//                    xelement.AddGroup(group);
-//                }
-//            }
-
-//            return xelement;
-//        }
-
-//        private static XGroup ParseGroup(XElement groupElement)
-//        {
-//            var group = new XGroup(groupElement.Attribute("stringid")?.Value ?? "");
-
-//            foreach (var itemElement in groupElement.Elements("Item"))
-//            {
-//                var item = ParseItem(itemElement);
-//                group.AddItem(item);
-//            }
-
-//            return group;
-//        }
-
-//        private static XItem ParseItem(XElement itemElement)
-//        {
-//            var item = new XItem();
-
-//            foreach (var attribute in itemElement.Attributes())
-//            {
-//                item.SetAttribute(attribute.Name.LocalName, attribute.Value);
-//            }
-
-//            return item;
-//        }
-//    }
-
-//    /// <summary>
-//    /// DTO for frontend-safe representation of XTree
-//    /// </summary>
-//    public class XTreeDto
-//    {
-//        public string Name { get; set; } = string.Empty;
-//        public List<XGroupDto> XGroups { get; set; } = new();
-//    }
-
-//    public class XGroupDto
-//    {
-//        public string StringId { get; set; } = string.Empty;
-//        public List<Dictionary<string, object?>> Items { get; set; } = new();
-//    }
-//}

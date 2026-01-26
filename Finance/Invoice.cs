@@ -11,6 +11,7 @@
         public double ExRate { get; set; }
         public decimal Vat { get; set; }
         public decimal WithHolding { get; set; }
+        public decimal ExchangeRate { get; set; }
         public List<InvoiceDetail>? Details { get; set; }
         public List<InvoiceFinance>? Finance { get; set; }
         public InvoiceSummary? Summary { get; set; }

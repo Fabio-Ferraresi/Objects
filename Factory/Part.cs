@@ -118,6 +118,8 @@ namespace Objects
         [XmlAttribute] public int id { get; set; }
         [XmlAttribute] public DateTime date { get; set; }
         [XmlAttribute] public decimal amount { get; set; }
+        [XmlAttribute] public string source { get; set; }
+        [XmlAttribute] public int type { get; set; }
     }
     public class PComponent
     {

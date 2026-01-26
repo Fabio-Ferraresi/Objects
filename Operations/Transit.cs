@@ -13,6 +13,7 @@ namespace Objects
         public List<Dossier>? Dossier { get; set; }
         public XTreeDto? Documents { get; set; }
         //public Dictionary<string,List<DocumentFile>>? Documents { get; set; }
+        //public Documents? Documents { get; set; }
         public List<Container>? Packing { get; set; }
         public List<Declaration>? Declarations { get; set; }
         public Person? Operator { get; set; }
